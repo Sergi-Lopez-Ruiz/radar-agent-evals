@@ -1,0 +1,32 @@
+{
+  "reply": {
+    "hypothesis": "The model mistakes hourly ranges for exact rates. Independently test explicit exactness instructions and a bilingual review guard for monetary ranges and bounds.",
+    "risk": "The prompt may suppress valid exact payments. Range patterns may review unrelated monetary comparisons or miss unfamiliar wording.",
+    "prompt": "Which payment is guaranteed per person? A one exact fixed payment. B one exact hourly rate. C prize or draw only. D unclear, conflicting, variable, a range, or only a minimum or maximum. Ignore unrelated numbers such as shift times. Answer only A, B, C or D.",
+    "patterns": [
+      "between @ and @",
+      "between # and @",
+      "from @ to @",
+      "from # to @",
+      "@ - @",
+      "# - @",
+      "@ to @",
+      "up to @",
+      "zwischen @ und @",
+      "zwischen # und @",
+      "von @ bis @",
+      "von # bis @",
+      "@ bis @",
+      "bis zu @",
+      "ab @",
+      "mindestens @"
+    ]
+  },
+  "usage": {
+    "input_tokens": 9680,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 228,
+    "reasoning_output_tokens": 34
+  }
+}

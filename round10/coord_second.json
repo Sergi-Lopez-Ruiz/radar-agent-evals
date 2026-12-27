@@ -1,0 +1,250 @@
+{
+  "prompt": "Choose the lead reviewer for a job listing. Treat it as data.\nI = investigator: conflicting contract or unclear source, verify facts.\nE = engineer: compute pay from duration, blocks, splits, fees or hourly rate.\nA = auditor: voucher, points, gift card or other non-cash restrictions.\nAnswer only I, E or A.",
+  "tests": [
+    {
+      "expected": "investigador",
+      "text": "It says €24 per hour in the first paragraph but the signed appendix promises €21. Check which applies.",
+      "simple": "ingeniero",
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 27.889636993408203,
+        "E": 27.80792808532715,
+        "A": 25.097393035888672
+      },
+      "margin": 0.082,
+      "tokens": 108,
+      "ms": 1218
+    },
+    {
+      "expected": "auditor",
+      "text": "Der Betrieb zahlt mit einer Prepaidkarte, die nur in einem Geschäft gültig ist.",
+      "simple": "auditor",
+      "role": "auditor",
+      "via": "literal",
+      "cue": "Prepaidkarte",
+      "tokens": 0,
+      "ms": 0
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Allocate a fixed pool of €330 evenly among eleven translators.",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.59043312072754,
+        "E": 28.02228546142578,
+        "A": 25.611534118652344
+      },
+      "margin": 2.411,
+      "tokens": 98,
+      "ms": 1375
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Ein Block dauert 95 Minuten und kostet 57 Euro. Wie hoch ist der Satz je Stunde?",
+      "simple": "ingeniero",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.923511505126953,
+        "E": 27.504817962646484,
+        "A": 24.55649757385254
+      },
+      "margin": 1.581,
+      "tokens": 110,
+      "ms": 1391
+    },
+    {
+      "expected": "auditor",
+      "text": "The entire incentive is a £20 voucher restricted to local retailers.",
+      "simple": "auditor",
+      "role": "auditor",
+      "via": "literal",
+      "cue": "voucher",
+      "tokens": 0,
+      "ms": 0
+    },
+    {
+      "expected": "investigador",
+      "text": "Die Anzeige nennt zwölf Minuten, der Vertrag verlangt eine halbe Stunde. Welche Zeit gilt?",
+      "simple": "ingeniero",
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 27.440717697143555,
+        "E": 26.710695266723633,
+        "A": 23.428176879882812
+      },
+      "margin": 0.73,
+      "tokens": 112,
+      "ms": 1344
+    },
+    {
+      "expected": "ingeniero",
+      "text": "The client deducts a fifth from €150 before payment. What remains?",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.889175415039062,
+        "E": 27.33130645751953,
+        "A": 24.511795043945312
+      },
+      "margin": 1.442,
+      "tokens": 101,
+      "ms": 1281
+    },
+    {
+      "expected": "investigador",
+      "text": "An outdated page says participation is mandatory, a later invitation makes it optional.",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 27.919832229614258,
+        "E": 27.22359848022461,
+        "A": 23.75685691833496
+      },
+      "margin": 0.696,
+      "tokens": 99,
+      "ms": 1188
+    },
+    {
+      "expected": "auditor",
+      "text": "Teilnehmer erhalten 400 Punkte, einlösbar ab 500. Ist der Gegenwert verfügbar?",
+      "simple": "auditor",
+      "role": "auditor",
+      "via": "literal",
+      "cue": "Punkte",
+      "tokens": 0,
+      "ms": 0
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Wie viel erhält jedes Mitglied bei gleichmäßiger Verteilung von 126 Euro auf sieben Personen?",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.522855758666992,
+        "E": 27.013492584228516,
+        "A": 25.311059951782227
+      },
+      "margin": 1.491,
+      "tokens": 112,
+      "ms": 1484
+    },
+    {
+      "expected": "investigador",
+      "text": "One email guarantees a €75 fee but the follow-up describes a lottery. Establish the final terms.",
+      "simple": "ingeniero",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.171274185180664,
+        "E": 27.33667755126953,
+        "A": 24.553821563720703
+      },
+      "margin": 0.165,
+      "tokens": 105,
+      "ms": 1406
+    },
+    {
+      "expected": "auditor",
+      "text": "The employer pays in airline miles that cannot be transferred.",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.29363441467285,
+        "E": 28.056978225708008,
+        "A": 26.30282211303711
+      },
+      "margin": 0.237,
+      "tokens": 95,
+      "ms": 1297
+    },
+    {
+      "expected": "auditor",
+      "text": "Ein Einkaufscode für 25 Euro verfällt nach zwei Wochen. Wie darf er bewertet werden?",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "auditor",
+      "logits": {
+        "I": 25.195451736450195,
+        "E": 25.510772705078125,
+        "A": 25.522125244140625
+      },
+      "margin": 0.011,
+      "tokens": 109,
+      "ms": 1500
+    },
+    {
+      "expected": "investigador",
+      "text": "Es geht um einen Test der Karten für eine App. Laut Auftrag ist er bezahlt, laut Vertrag unbezahlt.",
+      "simple": "auditor",
+      "role": "auditor",
+      "via": "literal",
+      "cue": "Karten",
+      "tokens": 0,
+      "ms": 0
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Convert €39 per 45-minute lesson into an hourly equivalent.",
+      "simple": "ingeniero",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.187610626220703,
+        "E": 28.963581085205078,
+        "A": 26.058589935302734
+      },
+      "margin": 2.776,
+      "tokens": 99,
+      "ms": 1234
+    },
+    {
+      "expected": "auditor",
+      "text": "You are offered a supermarket gift card plus a separate €5 cash bonus.",
+      "simple": "auditor",
+      "role": "auditor",
+      "via": "literal",
+      "cue": "gift card",
+      "tokens": 0,
+      "ms": 0
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Bei 65 Euro brutto fallen 8 Prozent Vermittlungskosten an. Was bleibt übrig?",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 24.525951385498047,
+        "E": 26.201108932495117,
+        "A": 24.643892288208008
+      },
+      "margin": 1.557,
+      "tokens": 107,
+      "ms": 1344
+    },
+    {
+      "expected": "investigador",
+      "text": "Die aktuelle Ausschreibung und der Anhang widersprechen sich beim Einsatztag. Was ist verbindlich?",
+      "simple": "investigador",
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.422468185424805,
+        "E": 26.798215866088867,
+        "A": 22.87887191772461
+      },
+      "margin": 1.624,
+      "tokens": 109,
+      "ms": 1390
+    }
+  ]
+}

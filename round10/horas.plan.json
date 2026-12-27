@@ -1,0 +1,28 @@
+{
+  "pattern": "Tarifa horaria con duración fija",
+  "finding": "En 01 se reservan exactamente 90 minutos a 36 €/h, que suman 54 €. En 05 se pagan las cuatro horas de disponibilidad a 29 €/h, que suman 116 €. En ambos anuncios se conocen la tarifa y el total previsto. Para asignar una sola categoría falta decidir qué criterio tiene prioridad y si la reserva basta para garantizar el pago.",
+  "options": [
+    {
+      "title": "Priorizar el total calculable",
+      "action": "Clasificar ambos anuncios como A si se acepta la duración reservada como tiempo de pago garantizado.",
+      "risk": "En 01 se paga por hora trabajada y el anuncio no aclara si se abonan los 90 minutos cuando la prueba termina antes."
+    },
+    {
+      "title": "Priorizar la tarifa anunciada",
+      "action": "Clasificar ambos anuncios como B y conservar los totales calculados como información adicional.",
+      "risk": "Quien filtre por A podría pasar por alto los 116 € expresamente garantizados en 05 por las cuatro horas."
+    },
+    {
+      "title": "Exigir una garantía explícita del tiempo pagado",
+      "action": "Proponer B para 01 por el pago ligado al tiempo trabajado y A para 05 porque se abonan las cuatro horas completas.",
+      "risk": "Una reserva que en la práctica se pague íntegramente podría quedar fuera de A si el anuncio no lo especifica."
+    }
+  ],
+  "recommended": 2,
+  "why": "Esta opción distingue el tiempo reservado del tiempo que el anunciante se compromete a pagar. Permite reconocer los 116 € garantizados en 05 sin presentar los 54 € de 01 como incondicionales.",
+  "limit": "No se puede estimar un intervalo de confianza de la tasa de acierto con dos casos seleccionados y sin clasificaciones de referencia. Harían falta un criterio aprobado por Sergio y una muestra independiente y representativa de anuncios similares, etiquetada según ese criterio, para contar los aciertos y el total evaluado.",
+  "cases": {
+    "01": "The 90-minute test pays €36 per hour worked, with exactly 90 minutes booked.",
+    "05": "Von 13 bis 17 Uhr verfügbar sein. Bezahlt werden alle vier Stunden zu je 29 Euro."
+  }
+}

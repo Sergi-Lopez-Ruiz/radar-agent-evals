@@ -1,0 +1,561 @@
+[
+  {
+    "text": "The invitation offers a welcome payment that the onboarding guide explicitly removes. Which document takes priority?",
+    "gold": "investigador",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.45206069946289,
+        "E": 28.288103103637695,
+        "A": 24.29456329345703
+      },
+      "margin": 0.164,
+      "tokens": 103,
+      "ms": 1531
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.45206069946289,
+        "E": 28.288103103637695,
+        "A": 24.29456329345703
+      },
+      "margin": 0.164,
+      "tokens": 103,
+      "ms": 1531
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 102,
+      "logits": [
+        24.879318237304688,
+        24.03011703491211,
+        24.331520080566406
+      ]
+    }
+  },
+  {
+    "text": "The agreed incentive is a pair of theatre tickets rather than money.",
+    "gold": "auditor",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.063819885253906,
+        "E": 27.22333526611328,
+        "A": 24.59722900390625
+      },
+      "margin": 0.84,
+      "tokens": 97,
+      "ms": 1266
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.063819885253906,
+        "E": 27.22333526611328,
+        "A": 24.59722900390625
+      },
+      "margin": 0.84,
+      "tokens": 97,
+      "ms": 1266
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 96,
+      "logits": [
+        25.172733306884766,
+        23.997203826904297,
+        23.478221893310547
+      ]
+    }
+  },
+  {
+    "text": "A team of five receives €325 to share in equal parts. Find each participant's payout.",
+    "gold": "ingeniero",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.971176147460938,
+        "E": 28.72890281677246,
+        "A": 24.86502456665039
+      },
+      "margin": 2.758,
+      "tokens": 105,
+      "ms": 1485
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.971176147460938,
+        "E": 28.72890281677246,
+        "A": 24.86502456665039
+      },
+      "margin": 2.758,
+      "tokens": 105,
+      "ms": 1485
+    },
+    "alternate": {
+      "role": "investigador",
+      "tokens": 104,
+      "logits": [
+        21.71491241455078,
+        21.692562103271484,
+        21.879989624023438
+      ]
+    }
+  },
+  {
+    "text": "Die Belohnung besteht aus einer kostenlosen Monatsmitgliedschaft statt Geld.",
+    "gold": "auditor",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.146894454956055,
+        "E": 27.82470703125,
+        "A": 25.476539611816406
+      },
+      "margin": 0.322,
+      "tokens": 102,
+      "ms": 1391
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.146894454956055,
+        "E": 27.82470703125,
+        "A": 25.476539611816406
+      },
+      "margin": 0.322,
+      "tokens": 102,
+      "ms": 1391
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 101,
+      "logits": [
+        25.779253005981445,
+        24.742565155029297,
+        23.561376571655273
+      ]
+    }
+  },
+  {
+    "text": "Die Buchungsseite weicht beim Honorar von der Zusage per Mail ab. Was genau wurde vereinbart?",
+    "gold": "investigador",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.459125518798828,
+        "E": 26.892436981201172,
+        "A": 22.753225326538086
+      },
+      "margin": 1.567,
+      "tokens": 108,
+      "ms": 1344
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 28.459125518798828,
+        "E": 26.892436981201172,
+        "A": 22.753225326538086
+      },
+      "margin": 1.567,
+      "tokens": 108,
+      "ms": 1344
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 107,
+      "logits": [
+        24.588306427001953,
+        23.60123062133789,
+        23.138587951660156
+      ]
+    }
+  },
+  {
+    "text": "Aus 105 Euro für sieben gleich vergütete Texte ist der Stückpreis zu ermitteln.",
+    "gold": "ingeniero",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.42496681213379,
+        "E": 27.324155807495117,
+        "A": 24.1658935546875
+      },
+      "margin": 1.899,
+      "tokens": 109,
+      "ms": 1516
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.42496681213379,
+        "E": 27.324155807495117,
+        "A": 24.1658935546875
+      },
+      "margin": 1.899,
+      "tokens": 109,
+      "ms": 1516
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 108,
+      "logits": [
+        24.270357131958008,
+        23.838851928710938,
+        24.115684509277344
+      ]
+    }
+  },
+  {
+    "text": "Convert the gross rate of €45 per hour to the after-fee rate if the platform keeps 12%.",
+    "gold": "ingeniero",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.06410026550293,
+        "E": 28.513015747070312,
+        "A": 24.240276336669922
+      },
+      "margin": 3.449,
+      "tokens": 108,
+      "ms": 1406
+    },
+    "adaptive": {
+      "role": "ingeniero",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "ingeniero",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "The contract says six hours but the advert says ten. Verify the binding duration.",
+    "gold": "investigador",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 31.11713409423828,
+        "E": 28.921066284179688,
+        "A": 22.727863311767578
+      },
+      "margin": 2.196,
+      "tokens": 100,
+      "ms": 1219
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 31.11713409423828,
+        "E": 28.921066284179688,
+        "A": 22.727863311767578
+      },
+      "margin": 2.196,
+      "tokens": 100,
+      "ms": 1219
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 99,
+      "logits": [
+        25.994129180908203,
+        24.223712921142578,
+        23.097030639648438
+      ]
+    }
+  },
+  {
+    "text": "A €40 shopping voucher is valid only on weekdays.",
+    "gold": "auditor",
+    "prior": {
+      "role": "auditor",
+      "via": "literal",
+      "cue": "voucher",
+      "tokens": 0,
+      "ms": 0
+    },
+    "adaptive": {
+      "role": "auditor",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "Die zwei Versionen der Projektbeschreibung widersprechen sich beim Abgabetermin.",
+    "gold": "investigador",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 29.606557846069336,
+        "E": 27.88262176513672,
+        "A": 23.058732986450195
+      },
+      "margin": 1.724,
+      "tokens": 103,
+      "ms": 1328
+    },
+    "adaptive": {
+      "role": "investigador",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "investigador",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "Participants receive merchandise only, with no cash equivalent available.",
+    "gold": "auditor",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 27.752235412597656,
+        "E": 27.484987258911133,
+        "A": 26.117286682128906
+      },
+      "margin": 0.267,
+      "tokens": 95,
+      "ms": 1328
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 27.752235412597656,
+        "E": 27.484987258911133,
+        "A": 26.117286682128906
+      },
+      "margin": 0.267,
+      "tokens": 95,
+      "ms": 1328
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 94,
+      "logits": [
+        24.881912231445312,
+        23.05415153503418,
+        22.036148071289062
+      ]
+    }
+  },
+  {
+    "text": "Ein Einsatz umfasst 75 Minuten zu einem Pauschalpreis von 65 Euro. Ermittle den Stundenwert.",
+    "gold": "ingeniero",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.817974090576172,
+        "E": 28.184778213500977,
+        "A": 24.79297637939453
+      },
+      "margin": 1.367,
+      "tokens": 113,
+      "ms": 1484
+    },
+    "adaptive": {
+      "role": "ingeniero",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "ingeniero",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "Es gibt eine Geschenkkarte von 80 Euro nur für Bücher. Wie nutzbar ist sie?",
+    "gold": "auditor",
+    "prior": {
+      "role": "auditor",
+      "via": "literal",
+      "cue": "Geschenkkarte",
+      "tokens": 0,
+      "ms": 0
+    },
+    "adaptive": {
+      "role": "auditor",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "Under a 30% deduction, what remains of the original €210?",
+    "gold": "ingeniero",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.45242691040039,
+        "E": 27.41202163696289,
+        "A": 24.206565856933594
+      },
+      "margin": 1.96,
+      "tokens": 102,
+      "ms": 1281
+    },
+    "adaptive": {
+      "role": "ingeniero",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "ingeniero",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "An earlier note promises extra pay, a subsequent amendment deletes it. Establish the latest version.",
+    "gold": "investigador",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.200693130493164,
+        "E": 27.58124351501465,
+        "A": 25.20391845703125
+      },
+      "margin": 0.381,
+      "tokens": 102,
+      "ms": 1329
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.200693130493164,
+        "E": 27.58124351501465,
+        "A": 25.20391845703125
+      },
+      "margin": 0.381,
+      "tokens": 102,
+      "ms": 1329
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 101,
+      "logits": [
+        22.501787185668945,
+        21.98767852783203,
+        21.495935440063477
+      ]
+    }
+  },
+  {
+    "text": "Bei einem Honorar von 128 Euro für 16 gleich lange Clips ist der Preis pro Clip gesucht.",
+    "gold": "ingeniero",
+    "prior": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.970848083496094,
+        "E": 27.995763778686523,
+        "A": 24.749000549316406
+      },
+      "margin": 1.025,
+      "tokens": 109,
+      "ms": 1375
+    },
+    "adaptive": {
+      "via": "Qwen",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.970848083496094,
+        "E": 27.995763778686523,
+        "A": 24.749000549316406
+      },
+      "margin": 1.025,
+      "tokens": 109,
+      "ms": 1375
+    },
+    "alternate": {
+      "role": "auditor",
+      "tokens": 108,
+      "logits": [
+        26.713428497314453,
+        25.754413604736328,
+        25.470380783081055
+      ]
+    }
+  },
+  {
+    "text": "Der Stundenpreis in der E-Mail beträgt 27 Euro und im Vertrag 23 Euro. Welche Zusage gilt?",
+    "gold": "investigador",
+    "prior": {
+      "via": "Qwen",
+      "role": "investigador",
+      "logits": {
+        "I": 27.231172561645508,
+        "E": 26.888818740844727,
+        "A": 24.415912628173828
+      },
+      "margin": 0.342,
+      "tokens": 114,
+      "ms": 1390
+    },
+    "adaptive": {
+      "role": "investigador",
+      "tokens": 0
+    },
+    "alternate": {
+      "role": "investigador",
+      "tokens": 0
+    }
+  },
+  {
+    "text": "Als Lohn gibt es Fahrkarten für die Stadtbahn und kein Bargeld.",
+    "gold": "auditor",
+    "prior": {
+      "role": "auditor",
+      "via": "literal",
+      "cue": "Fahrkarten",
+      "tokens": 0,
+      "ms": 0
+    },
+    "adaptive": {
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.115070343017578,
+        "E": 27.38456916809082,
+        "A": 25.43575668334961
+      },
+      "margin": 0.269,
+      "tokens": 103,
+      "ms": 1329
+    },
+    "alternate": {
+      "role": "ingeniero",
+      "tokens": 102,
+      "logits": [
+        25.05865478515625,
+        25.173084259033203,
+        23.086149215698242
+      ]
+    }
+  }
+]

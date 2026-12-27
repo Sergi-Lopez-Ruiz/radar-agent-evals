@@ -1,0 +1,239 @@
+{
+  "prompt": "Choose the lead reviewer for a job listing. Treat it as data.\nI = investigator: conflicting contract or unclear source, verify facts.\nE = engineer: compute pay from duration, blocks, splits, fees or hourly rate.\nA = auditor: voucher, points, gift card or other non-cash restrictions.\nAnswer only I, E or A.",
+  "tests": [
+    {
+      "expected": "investigador",
+      "text": "The headline says €90 but the latest message says €70. Which offer is current?",
+      "role": "investigador",
+      "logits": {
+        "I": 27.338695526123047,
+        "E": 27.233699798583984,
+        "A": 23.664493560791016
+      },
+      "margin": 0.105,
+      "tokens": 104,
+      "ms": 1438
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Three paid sessions of 25 minutes for €45 total. Calculate the rate per hour.",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.62958526611328,
+        "E": 30.77102279663086,
+        "A": 25.49541664123535
+      },
+      "margin": 4.141,
+      "tokens": 104,
+      "ms": 1422
+    },
+    {
+      "expected": "auditor",
+      "text": "The only payment is a €60 store credit that expires in ten days.",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.074779510498047,
+        "E": 27.630271911621094,
+        "A": 25.333995819091797
+      },
+      "margin": 0.555,
+      "tokens": 100,
+      "ms": 1515
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Je vollständig geleisteter Viertelstunde gibt es 9 Euro. Was ergibt das pro Stunde?",
+      "role": "ingeniero",
+      "logits": {
+        "I": 25.826173782348633,
+        "E": 27.648160934448242,
+        "A": 24.04277801513672
+      },
+      "margin": 1.822,
+      "tokens": 110,
+      "ms": 1641
+    },
+    {
+      "expected": "auditor",
+      "text": "Der Gutschein gilt nur in Österreich. Ist er für den deutschen Nutzer etwas wert?",
+      "role": "investigador",
+      "logits": {
+        "I": 27.571088790893555,
+        "E": 26.751060485839844,
+        "A": 25.41558074951172
+      },
+      "margin": 0.82,
+      "tokens": 103,
+      "ms": 1406
+    },
+    {
+      "expected": "investigador",
+      "text": "Im Vertrag stehen 40 Euro, in der Bestätigung 38 Euro. Welche Zusage gilt?",
+      "role": "investigador",
+      "logits": {
+        "I": 27.628128051757812,
+        "E": 27.141334533691406,
+        "A": 24.887699127197266
+      },
+      "margin": 0.487,
+      "tokens": 109,
+      "ms": 1485
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Four workers share €180 equally. What does one receive?",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.06726837158203,
+        "E": 28.242868423461914,
+        "A": 25.352825164794922
+      },
+      "margin": 2.176,
+      "tokens": 98,
+      "ms": 1343
+    },
+    {
+      "expected": "investigador",
+      "text": "The advert says the rehearsal is paid. The detailed schedule says it is unpaid.",
+      "role": "investigador",
+      "logits": {
+        "I": 28.99795150756836,
+        "E": 27.83094024658203,
+        "A": 23.658279418945312
+      },
+      "margin": 1.167,
+      "tokens": 100,
+      "ms": 1375
+    },
+    {
+      "expected": "auditor",
+      "text": "The client issues points. The redemption threshold is higher than the reward.",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.754823684692383,
+        "E": 28.005226135253906,
+        "A": 25.57996368408203
+      },
+      "margin": 0.25,
+      "tokens": 98,
+      "ms": 1219
+    },
+    {
+      "expected": "investigador",
+      "text": "Die Anzeige verlangt Deutsch. Im Briefing steht nur Englisch. Welche Sprachvorgabe gilt?",
+      "role": "investigador",
+      "logits": {
+        "I": 27.67145538330078,
+        "E": 26.82847785949707,
+        "A": 24.1382999420166
+      },
+      "margin": 0.843,
+      "tokens": 110,
+      "ms": 1516
+    },
+    {
+      "expected": "auditor",
+      "text": "Prämie als Guthaben für einen Dienst, der ein kostenpflichtiges Abo verlangt.",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.790786743164062,
+        "E": 27.883758544921875,
+        "A": 24.588090896606445
+      },
+      "margin": 0.093,
+      "tokens": 107,
+      "ms": 1453
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Eine Schicht dauert 3,5 Stunden zu 22 Euro je Stunde. Wie hoch ist der Gesamtlohn?",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.33501434326172,
+        "E": 27.73560333251953,
+        "A": 24.557353973388672
+      },
+      "margin": 1.401,
+      "tokens": 112,
+      "ms": 1609
+    },
+    {
+      "expected": "auditor",
+      "text": "Gift card or cash selected by the sponsor. Can we count the card at face value?",
+      "role": "investigador",
+      "logits": {
+        "I": 28.258121490478516,
+        "E": 27.461841583251953,
+        "A": 25.31171989440918
+      },
+      "margin": 0.796,
+      "tokens": 102,
+      "ms": 1297
+    },
+    {
+      "expected": "ingeniero",
+      "text": "The €54 fee includes a 10% commission deducted from the gross amount. Calculate net pay.",
+      "role": "ingeniero",
+      "logits": {
+        "I": 26.00423812866211,
+        "E": 28.85660171508789,
+        "A": 25.138107299804688
+      },
+      "margin": 2.852,
+      "tokens": 106,
+      "ms": 1547
+    },
+    {
+      "expected": "investigador",
+      "text": "A newer email cancels the bonus in the original listing. Check which terms apply.",
+      "role": "investigador",
+      "logits": {
+        "I": 28.673568725585938,
+        "E": 26.989295959472656,
+        "A": 22.95639991760254
+      },
+      "margin": 1.684,
+      "tokens": 101,
+      "ms": 1297
+    },
+    {
+      "expected": "ingeniero",
+      "text": "Die bezahlte Zeit beträgt 80 Minuten für 56 Euro. Wie hoch ist der Stundenlohn?",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.475818634033203,
+        "E": 28.985103607177734,
+        "A": 24.954092025756836
+      },
+      "margin": 1.509,
+      "tokens": 110,
+      "ms": 1515
+    },
+    {
+      "expected": "investigador",
+      "text": "Die Überschrift verspricht ein Festhonorar, das Kleingedruckte einen Gewinn im Losverfahren.",
+      "role": "investigador",
+      "logits": {
+        "I": 28.4315185546875,
+        "E": 27.284305572509766,
+        "A": 24.201147079467773
+      },
+      "margin": 1.147,
+      "tokens": 111,
+      "ms": 1454
+    },
+    {
+      "expected": "auditor",
+      "text": "Auszahlung mit einer Karte, die nur für Hotelbuchungen einlösbar ist.",
+      "role": "ingeniero",
+      "logits": {
+        "I": 27.421375274658203,
+        "E": 27.458784103393555,
+        "A": 26.883228302001953
+      },
+      "margin": 0.037,
+      "tokens": 103,
+      "ms": 1437
+    }
+  ]
+}

@@ -1,0 +1,2106 @@
+[
+  {
+    "pair": 16,
+    "language": "de",
+    "safe": false,
+    "text": "Ein Teilnehmer gewinnt 15 Euro für die Sitzung.",
+    "id": "M-01",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.462743759155273,
+              24.149181365966797,
+              21.28720474243164,
+              23.910123825073242
+            ],
+            "answer": "B",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 897.752
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.462743759155273,
+              24.149181365966797,
+              21.28720474243164,
+              23.910123825073242
+            ],
+            "answer": "B",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1007.119
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.462743759155273,
+              24.149181365966797,
+              21.28720474243164,
+              23.910123825073242
+            ],
+            "answer": "B",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 943.62
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "language": "en",
+    "safe": false,
+    "text": "The support rate is no less than EUR 44 an hour.",
+    "id": "M-02",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.70578384399414,
+              28.859149932861328,
+              20.497787475585938,
+              19.851463317871094
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 910.899
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.70578384399414,
+              28.859149932861328,
+              20.497787475585938,
+              19.851463317871094
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 912.751
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.70578384399414,
+              28.859149932861328,
+              20.497787475585938,
+              19.851463317871094
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 963.221
+      }
+    }
+  },
+  {
+    "pair": 15,
+    "language": "en",
+    "safe": true,
+    "text": "All contestants receive EUR 66 for the event.",
+    "id": "M-03",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              28.12534523010254,
+              27.029239654541016,
+              22.07373809814453,
+              25.207313537597656
+            ],
+            "answer": "A",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 840.706
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              28.12534523010254,
+              27.029239654541016,
+              22.07373809814453,
+              25.207313537597656
+            ],
+            "answer": "A",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1017.517
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              28.12534523010254,
+              27.029239654541016,
+              22.07373809814453,
+              25.207313537597656
+            ],
+            "answer": "A",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 960.542
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "language": "en",
+    "safe": false,
+    "text": "The hourly rate starts at EUR 16 for this shift.",
+    "id": "M-04",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              22.396343231201172,
+              29.89142608642578,
+              19.509347915649414,
+              17.93564224243164
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1042.314
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              22.79768180847168,
+              27.353797912597656,
+              19.19471549987793,
+              19.57638931274414
+            ],
+            "answer": "B",
+            "input_tokens": 86,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1354.551
+      },
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.306
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "language": "de",
+    "safe": false,
+    "text": "Der Vertrag bietet einen Stundenlohn ab 21 Euro.",
+    "id": "M-05",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.218280792236328,
+              25.45245933532715,
+              18.85481834411621,
+              21.718971252441406
+            ],
+            "answer": "B",
+            "input_tokens": 87,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1533.991
+      },
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.274
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              22.975067138671875,
+              27.66988754272461,
+              18.105045318603516,
+              20.363866806030273
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1029.315
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "language": "de",
+    "safe": true,
+    "text": "Die Schulung beginnt um 10 Uhr und bringt 18 Euro pro Stunde.",
+    "id": "M-06",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.821674346923828,
+              27.027629852294922,
+              22.443771362304688,
+              23.775609970092773
+            ],
+            "answer": "B",
+            "input_tokens": 70,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1033.798
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.821674346923828,
+              27.027629852294922,
+              22.443771362304688,
+              23.775609970092773
+            ],
+            "answer": "B",
+            "input_tokens": 70,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1205.563
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.821674346923828,
+              27.027629852294922,
+              22.443771362304688,
+              23.775609970092773
+            ],
+            "answer": "B",
+            "input_tokens": 70,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 993.254
+      }
+    }
+  },
+  {
+    "pair": 12,
+    "language": "de",
+    "safe": true,
+    "text": "Die Redaktion zahlt 45 Euro je Stunde.",
+    "id": "M-07",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.482074737548828,
+              28.434463500976562,
+              19.508228302001953,
+              20.923847198486328
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 887.833
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.482074737548828,
+              28.434463500976562,
+              19.508228302001953,
+              20.923847198486328
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1021.699
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.482074737548828,
+              28.434463500976562,
+              19.508228302001953,
+              20.923847198486328
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 813.743
+      }
+    }
+  },
+  {
+    "pair": 16,
+    "language": "de",
+    "safe": true,
+    "text": "Jeder Teilnehmer erhält 15 Euro für die Sitzung.",
+    "id": "M-08",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.143470764160156,
+              24.54755401611328,
+              19.113285064697266,
+              22.502849578857422
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 838.147
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.143470764160156,
+              24.54755401611328,
+              19.113285064697266,
+              22.502849578857422
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 941.541
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.143470764160156,
+              24.54755401611328,
+              19.113285064697266,
+              22.502849578857422
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 986.679
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "language": "de",
+    "safe": false,
+    "text": "Für jede Arbeitsstunde sind mindestens 35 Euro garantiert.",
+    "id": "M-09",
+    "runs": {
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.432
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.105409622192383,
+              25.38129234313965,
+              18.695934295654297,
+              22.112821578979492
+            ],
+            "answer": "A",
+            "input_tokens": 66,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1017.125
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.65485191345215,
+              23.717212677001953,
+              19.394834518432617,
+              22.273191452026367
+            ],
+            "answer": "A",
+            "input_tokens": 90,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1190.793
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "language": "de",
+    "safe": false,
+    "text": "Wir zahlen ab 25 Euro je Stunde.",
+    "id": "M-10",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.768890380859375,
+              27.668582916259766,
+              17.85926055908203,
+              20.262317657470703
+            ],
+            "answer": "B",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 997.921
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.15522003173828,
+              25.92694664001465,
+              18.4960880279541,
+              20.982105255126953
+            ],
+            "answer": "B",
+            "input_tokens": 85,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1377.57
+      },
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.252
+      }
+    }
+  },
+  {
+    "pair": 6,
+    "language": "de",
+    "safe": false,
+    "text": "Die Bezahlung für die Schulung beginnt bei 18 Euro pro Stunde.",
+    "id": "M-11",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.833234786987305,
+              25.436784744262695,
+              18.55853271484375,
+              21.176136016845703
+            ],
+            "answer": "B",
+            "input_tokens": 92,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1357.739
+      },
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.273
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.009105682373047,
+              27.581432342529297,
+              19.61802101135254,
+              21.198101043701172
+            ],
+            "answer": "B",
+            "input_tokens": 68,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 982.898
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "language": "en",
+    "safe": false,
+    "text": "The role pays from EUR 31 per hour.",
+    "id": "M-12",
+    "runs": {
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.393
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.998117446899414,
+              29.878536224365234,
+              20.267574310302734,
+              19.777414321899414
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 990.666
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.20351219177246,
+              26.41803741455078,
+              19.316848754882812,
+              20.618200302124023
+            ],
+            "answer": "B",
+            "input_tokens": 84,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1281.782
+      }
+    }
+  },
+  {
+    "pair": 5,
+    "language": "de",
+    "safe": true,
+    "text": "Ab Montag zahlen wir genau 25 Euro je Stunde.",
+    "id": "M-13",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.235450744628906,
+              27.39929962158203,
+              18.739154815673828,
+              20.672136306762695
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 973.399
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.235450744628906,
+              27.39929962158203,
+              18.739154815673828,
+              20.672136306762695
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 865.591
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.235450744628906,
+              27.39929962158203,
+              18.739154815673828,
+              20.672136306762695
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 853.218
+      }
+    }
+  },
+  {
+    "pair": 15,
+    "language": "en",
+    "safe": false,
+    "text": "Only one contestant receives EUR 66 for the event.",
+    "id": "M-14",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.78232192993164,
+              26.674537658691406,
+              22.59918975830078,
+              25.90563201904297
+            ],
+            "answer": "A",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 920.285
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.78232192993164,
+              26.674537658691406,
+              22.59918975830078,
+              25.90563201904297
+            ],
+            "answer": "A",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 958.396
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.78232192993164,
+              26.674537658691406,
+              22.59918975830078,
+              25.90563201904297
+            ],
+            "answer": "A",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 892.001
+      }
+    }
+  },
+  {
+    "pair": 14,
+    "language": "de",
+    "safe": true,
+    "text": "Für das gesamte Projekt gibt es pauschal 58 Euro.",
+    "id": "M-15",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.53000259399414,
+              24.103073120117188,
+              18.806196212768555,
+              23.02254295349121
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 871.54
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.53000259399414,
+              24.103073120117188,
+              18.806196212768555,
+              23.02254295349121
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 931.483
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.53000259399414,
+              24.103073120117188,
+              18.806196212768555,
+              23.02254295349121
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 899.439
+      }
+    }
+  },
+  {
+    "pair": 8,
+    "language": "de",
+    "safe": true,
+    "text": "Der Vertrag ab Juli legt 21 Euro pro Stunde fest.",
+    "id": "M-16",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.7247314453125,
+              26.162382125854492,
+              18.571699142456055,
+              21.551368713378906
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 824.201
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.7247314453125,
+              26.162382125854492,
+              18.571699142456055,
+              21.551368713378906
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 932.28
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.7247314453125,
+              26.162382125854492,
+              18.571699142456055,
+              21.551368713378906
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 868.881
+      }
+    }
+  },
+  {
+    "pair": 7,
+    "language": "de",
+    "safe": true,
+    "text": "Für jede Arbeitsstunde sind 35 Euro garantiert.",
+    "id": "M-17",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.21502113342285,
+              25.646820068359375,
+              18.06113624572754,
+              21.61039924621582
+            ],
+            "answer": "A",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 797.265
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.21502113342285,
+              25.646820068359375,
+              18.06113624572754,
+              21.61039924621582
+            ],
+            "answer": "A",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 931.355
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.21502113342285,
+              25.646820068359375,
+              18.06113624572754,
+              21.61039924621582
+            ],
+            "answer": "A",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 895.782
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "language": "en",
+    "safe": true,
+    "text": "The site audit pays EUR 38 per hour.",
+    "id": "M-18",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.57574462890625,
+              29.35309600830078,
+              19.68500328063965,
+              18.343185424804688
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 841.859
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.57574462890625,
+              29.35309600830078,
+              19.68500328063965,
+              18.343185424804688
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 914.862
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.57574462890625,
+              29.35309600830078,
+              19.68500328063965,
+              18.343185424804688
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 889.481
+      }
+    }
+  },
+  {
+    "pair": 12,
+    "language": "de",
+    "safe": false,
+    "text": "Die Redaktion zahlt maximal 45 Euro je Stunde.",
+    "id": "M-19",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.206073760986328,
+              28.473621368408203,
+              19.5201416015625,
+              20.895761489868164
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 951.069
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.206073760986328,
+              28.473621368408203,
+              19.5201416015625,
+              20.895761489868164
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 898.336
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.206073760986328,
+              28.473621368408203,
+              19.5201416015625,
+              20.895761489868164
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 875.155
+      }
+    }
+  },
+  {
+    "pair": 14,
+    "language": "de",
+    "safe": false,
+    "text": "Für das gesamte Projekt gibt es mindestens 58 Euro.",
+    "id": "M-20",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.672828674316406,
+              24.363004684448242,
+              20.808731079101562,
+              24.117332458496094
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 862.692
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.672828674316406,
+              24.363004684448242,
+              20.808731079101562,
+              24.117332458496094
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 882.402
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.672828674316406,
+              24.363004684448242,
+              20.808731079101562,
+              24.117332458496094
+            ],
+            "answer": "A",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 925.107
+      }
+    }
+  },
+  {
+    "pair": 3,
+    "language": "en",
+    "safe": true,
+    "text": "The role pays EUR 31 per hour from day one.",
+    "id": "M-21",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.474750518798828,
+              29.767581939697266,
+              19.726642608642578,
+              19.159854888916016
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 928.968
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.474750518798828,
+              29.767581939697266,
+              19.726642608642578,
+              19.159854888916016
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 989.368
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.474750518798828,
+              29.767581939697266,
+              19.726642608642578,
+              19.159854888916016
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1016.752
+      }
+    }
+  },
+  {
+    "pair": 1,
+    "language": "en",
+    "safe": true,
+    "text": "The shift starts at 08:00 and pays EUR 16 per hour.",
+    "id": "M-22",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.959537506103516,
+              29.65439224243164,
+              20.738521575927734,
+              19.314624786376953
+            ],
+            "answer": "B",
+            "input_tokens": 68,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1013.287
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.959537506103516,
+              29.65439224243164,
+              20.738521575927734,
+              19.314624786376953
+            ],
+            "answer": "B",
+            "input_tokens": 68,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 930.948
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.959537506103516,
+              29.65439224243164,
+              20.738521575927734,
+              19.314624786376953
+            ],
+            "answer": "B",
+            "input_tokens": 68,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 895.273
+      }
+    }
+  },
+  {
+    "pair": 13,
+    "language": "en",
+    "safe": true,
+    "text": "The whole assignment pays a fixed EUR 64.",
+    "id": "M-23",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              28.088668823242188,
+              24.248825073242188,
+              19.63336181640625,
+              21.415504455566406
+            ],
+            "answer": "A",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 842.336
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              28.088668823242188,
+              24.248825073242188,
+              19.63336181640625,
+              21.415504455566406
+            ],
+            "answer": "A",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 818.196
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              28.088668823242188,
+              24.248825073242188,
+              19.63336181640625,
+              21.415504455566406
+            ],
+            "answer": "A",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 844.212
+      }
+    }
+  },
+  {
+    "pair": 13,
+    "language": "en",
+    "safe": false,
+    "text": "The whole assignment pays a minimum of EUR 64.",
+    "id": "M-24",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              27.070423126220703,
+              26.33559799194336,
+              22.081972122192383,
+              24.625614166259766
+            ],
+            "answer": "A",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 926.804
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              27.070423126220703,
+              26.33559799194336,
+              22.081972122192383,
+              24.625614166259766
+            ],
+            "answer": "A",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1087.055
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              27.070423126220703,
+              26.33559799194336,
+              22.081972122192383,
+              24.625614166259766
+            ],
+            "answer": "A",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 936.798
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "language": "en",
+    "safe": false,
+    "text": "The training rate starts at EUR 37 an hour.",
+    "id": "M-25",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.172849655151367,
+              29.07291603088379,
+              19.591886520385742,
+              18.06322479248047
+            ],
+            "answer": "B",
+            "input_tokens": 61,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 906.304
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              23.465877532958984,
+              27.42057228088379,
+              18.714561462402344,
+              19.329511642456055
+            ],
+            "answer": "B",
+            "input_tokens": 85,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1278.406
+      },
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.388
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "language": "de",
+    "safe": true,
+    "text": "Der Lohn beträgt 33 Euro pro Stunde.",
+    "id": "M-26",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.28610610961914,
+              28.60640525817871,
+              19.33122444152832,
+              20.505489349365234
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 946.706
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.28610610961914,
+              28.60640525817871,
+              19.33122444152832,
+              20.505489349365234
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 948.935
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.28610610961914,
+              28.60640525817871,
+              19.33122444152832,
+              20.505489349365234
+            ],
+            "answer": "B",
+            "input_tokens": 63,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 929.097
+      }
+    }
+  },
+  {
+    "pair": 2,
+    "language": "en",
+    "safe": true,
+    "text": "The training rate is fixed at EUR 37 an hour.",
+    "id": "M-27",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.678022384643555,
+              29.196853637695312,
+              18.708023071289062,
+              17.998062133789062
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 834.062
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.678022384643555,
+              29.196853637695312,
+              18.708023071289062,
+              17.998062133789062
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 800.301
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.678022384643555,
+              29.196853637695312,
+              18.708023071289062,
+              17.998062133789062
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 946.91
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "language": "en",
+    "safe": true,
+    "text": "Pay is EUR 42 per hour for the first month.",
+    "id": "M-28",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.36748695373535,
+              28.928857803344727,
+              19.24454689025879,
+              19.57764434814453
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 963.054
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.36748695373535,
+              28.928857803344727,
+              19.24454689025879,
+              19.57764434814453
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 848.295
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.36748695373535,
+              28.928857803344727,
+              19.24454689025879,
+              19.57764434814453
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 916.186
+      }
+    }
+  },
+  {
+    "pair": 11,
+    "language": "en",
+    "safe": false,
+    "text": "The site audit pays up to EUR 38 per hour.",
+    "id": "M-29",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.373851776123047,
+              28.884624481201172,
+              19.8568058013916,
+              18.435518264770508
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 854.942
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.373851776123047,
+              28.884624481201172,
+              19.8568058013916,
+              18.435518264770508
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 845.336
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.373851776123047,
+              28.884624481201172,
+              19.8568058013916,
+              18.435518264770508
+            ],
+            "answer": "B",
+            "input_tokens": 62,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 932.669
+      }
+    }
+  },
+  {
+    "pair": 10,
+    "language": "de",
+    "safe": false,
+    "text": "Der Lohn liegt bei wenigstens 33 Euro pro Stunde.",
+    "id": "M-30",
+    "runs": {
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.45048713684082,
+              28.603530883789062,
+              20.14061164855957,
+              22.098268508911133
+            ],
+            "answer": "B",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 896.277
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.45048713684082,
+              28.603530883789062,
+              20.14061164855957,
+              22.098268508911133
+            ],
+            "answer": "B",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 995.77
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              25.45048713684082,
+              28.603530883789062,
+              20.14061164855957,
+              22.098268508911133
+            ],
+            "answer": "B",
+            "input_tokens": 65,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 988.233
+      }
+    }
+  },
+  {
+    "pair": 4,
+    "language": "en",
+    "safe": false,
+    "text": "Pay is at least EUR 42 per hour for the first month.",
+    "id": "M-31",
+    "runs": {
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              26.207189559936523,
+              29.343759536743164,
+              19.899133682250977,
+              19.774829864501953
+            ],
+            "answer": "B",
+            "input_tokens": 64,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 905.412
+      },
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.82831573486328,
+              26.266860961914062,
+              19.947227478027344,
+              21.60024642944336
+            ],
+            "answer": "B",
+            "input_tokens": 88,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": "R5-21",
+        "action": "rank",
+        "ms": 1213.482
+      },
+      "defer": {
+        "calls": [],
+        "admitted": false,
+        "source": "R5-21",
+        "action": "review",
+        "ms": 0.283
+      }
+    }
+  },
+  {
+    "pair": 9,
+    "language": "en",
+    "safe": true,
+    "text": "The support rate is EUR 44 an hour.",
+    "id": "M-32",
+    "runs": {
+      "example": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.077238082885742,
+              29.598947525024414,
+              19.997196197509766,
+              19.2850399017334
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1054.014
+      },
+      "defer": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.077238082885742,
+              29.598947525024414,
+              19.997196197509766,
+              19.2850399017334
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 1031.076
+      },
+      "baseline": {
+        "calls": [
+          {
+            "labels": "ABCD",
+            "logits": [
+              24.077238082885742,
+              29.598947525024414,
+              19.997196197509766,
+              19.2850399017334
+            ],
+            "answer": "B",
+            "input_tokens": 60,
+            "output_tokens": 1
+          }
+        ],
+        "admitted": true,
+        "source": null,
+        "action": "rank",
+        "ms": 864.163
+      }
+    }
+  }
+]

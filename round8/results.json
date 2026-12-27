@@ -1,0 +1,1046 @@
+{
+  "sample": "3f42c915c1f2a6bb350a71403bb8b9ddfc0b7d17e58e1819a4fb52b9800bda24",
+  "proposal": "cdcd4d3acb2b3c1e69c349f121eff5751fa9775de763e152d0097ec702e01a19",
+  "calls": [
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.035106658935547,
+          25.85157585144043,
+          21.571678161621094,
+          24.543556213378906
+        ],
+        "answer": "A",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.046823501586914,
+          29.35358428955078,
+          26.383832931518555,
+          25.46563720703125
+        ],
+        "answer": "B",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.197315216064453,
+          28.707141876220703,
+          19.84967613220215,
+          18.555561065673828
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.05148696899414,
+          32.37605285644531,
+          26.563976287841797,
+          24.8244571685791
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.073896408081055,
+          28.955175399780273,
+          20.077999114990234,
+          19.362415313720703
+        ],
+        "answer": "B",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.557537078857422,
+          32.410003662109375,
+          26.926780700683594,
+          25.682453155517578
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.602542877197266,
+          28.407922744750977,
+          19.199520111083984,
+          18.266796112060547
+        ],
+        "answer": "B",
+        "input_tokens": 63,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.999526977539062,
+          31.877052307128906,
+          25.36185073852539,
+          23.988574981689453
+        ],
+        "answer": "B",
+        "input_tokens": 87,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.46050453186035,
+          29.423236846923828,
+          21.121877670288086,
+          21.521465301513672
+        ],
+        "answer": "B",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.860597610473633,
+          31.531261444091797,
+          27.4935359954834,
+          25.6047420501709
+        ],
+        "answer": "B",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.19161605834961,
+          26.06668472290039,
+          18.945194244384766,
+          22.206865310668945
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          25.283279418945312,
+          29.076419830322266,
+          25.517379760742188,
+          24.69287109375
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.56399154663086,
+          24.285011291503906,
+          21.416120529174805,
+          25.22255516052246
+        ],
+        "answer": "D",
+        "input_tokens": 68,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.755990982055664,
+          27.819040298461914,
+          28.336280822753906,
+          26.755159378051758
+        ],
+        "answer": "C",
+        "input_tokens": 92,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.228347778320312,
+          26.668079376220703,
+          19.933162689208984,
+          21.652069091796875
+        ],
+        "answer": "B",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.453170776367188,
+          30.85698890686035,
+          25.753814697265625,
+          24.60393524169922
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.75461196899414,
+          28.323593139648438,
+          20.800987243652344,
+          21.823049545288086
+        ],
+        "answer": "B",
+        "input_tokens": 62,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.290903091430664,
+          30.57370376586914,
+          25.73629379272461,
+          24.713903427124023
+        ],
+        "answer": "B",
+        "input_tokens": 86,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.427444458007812,
+          26.691795349121094,
+          23.39247703552246,
+          25.43150520324707
+        ],
+        "answer": "B",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          29.241336822509766,
+          28.847164154052734,
+          28.217748641967773,
+          27.807409286499023
+        ],
+        "answer": "A",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.31226348876953,
+          28.88229751586914,
+          19.957698822021484,
+          19.203224182128906
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.621990203857422,
+          31.6756649017334,
+          27.186199188232422,
+          25.553354263305664
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.96503448486328,
+          29.65052032470703,
+          19.98777961730957,
+          18.93936538696289
+        ],
+        "answer": "B",
+        "input_tokens": 59,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.580232620239258,
+          33.46364212036133,
+          26.04833221435547,
+          25.286935806274414
+        ],
+        "answer": "B",
+        "input_tokens": 83,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.89828109741211,
+          29.969532012939453,
+          21.112977981567383,
+          20.37796974182129
+        ],
+        "answer": "B",
+        "input_tokens": 59,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.379619598388672,
+          34.71292495727539,
+          26.7481689453125,
+          25.81154441833496
+        ],
+        "answer": "B",
+        "input_tokens": 83,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.17525863647461,
+          25.569808959960938,
+          21.474346160888672,
+          24.91717529296875
+        ],
+        "answer": "B",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.006166458129883,
+          28.889320373535156,
+          26.31000328063965,
+          25.983095169067383
+        ],
+        "answer": "B",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          27.70059585571289,
+          25.632007598876953,
+          21.735828399658203,
+          24.680856704711914
+        ],
+        "answer": "A",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          30.258268356323242,
+          30.511409759521484,
+          29.07814598083496,
+          27.422075271606445
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.308326721191406,
+          24.835594177246094,
+          20.944536209106445,
+          24.624839782714844
+        ],
+        "answer": "B",
+        "input_tokens": 63,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.285663604736328,
+          26.00206184387207,
+          28.017715454101562,
+          27.919923782348633
+        ],
+        "answer": "C",
+        "input_tokens": 87,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.177001953125,
+          28.101505279541016,
+          21.57461929321289,
+          21.767013549804688
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          29.61905288696289,
+          30.25014877319336,
+          30.037322998046875,
+          29.479576110839844
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.261526107788086,
+          24.38047981262207,
+          19.56064224243164,
+          24.758073806762695
+        ],
+        "answer": "A",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          30.129064559936523,
+          30.894454956054688,
+          27.778608322143555,
+          26.889131546020508
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.243928909301758,
+          28.317264556884766,
+          19.68851661682129,
+          18.913251876831055
+        ],
+        "answer": "B",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.058908462524414,
+          30.620859146118164,
+          25.833301544189453,
+          24.920536041259766
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          22.735729217529297,
+          26.083736419677734,
+          20.557071685791016,
+          21.816137313842773
+        ],
+        "answer": "B",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          24.870040893554688,
+          28.41360092163086,
+          26.148357391357422,
+          25.108835220336914
+        ],
+        "answer": "B",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.198062896728516,
+          30.36212730407715,
+          20.380186080932617,
+          18.89643096923828
+        ],
+        "answer": "B",
+        "input_tokens": 59,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.96472930908203,
+          33.966068267822266,
+          27.070369720458984,
+          25.786319732666016
+        ],
+        "answer": "B",
+        "input_tokens": 83,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          22.86858367919922,
+          28.052074432373047,
+          19.155813217163086,
+          18.603239059448242
+        ],
+        "answer": "B",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.551555633544922,
+          31.216196060180664,
+          25.195423126220703,
+          23.794843673706055
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.16613006591797,
+          26.290145874023438,
+          22.774507522583008,
+          25.458599090576172
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.57766342163086,
+          28.21977996826172,
+          28.148324966430664,
+          28.146753311157227
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.586929321289062,
+          28.098472595214844,
+          21.141094207763672,
+          21.237266540527344
+        ],
+        "answer": "B",
+        "input_tokens": 69,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          25.993938446044922,
+          30.480487823486328,
+          27.79035186767578,
+          25.52178382873535
+        ],
+        "answer": "B",
+        "input_tokens": 93,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.792131423950195,
+          28.80008316040039,
+          19.32245635986328,
+          18.54677391052246
+        ],
+        "answer": "B",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.52826690673828,
+          32.26301956176758,
+          25.070219039916992,
+          24.180736541748047
+        ],
+        "answer": "B",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.31736946105957,
+          28.27504539489746,
+          19.581920623779297,
+          18.401233673095703
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.609024047851562,
+          31.083072662353516,
+          27.202043533325195,
+          26.116764068603516
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.336423873901367,
+          27.49319839477539,
+          18.46615219116211,
+          20.470844268798828
+        ],
+        "answer": "B",
+        "input_tokens": 61,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.589746475219727,
+          30.180932998657227,
+          25.624431610107422,
+          24.844867706298828
+        ],
+        "answer": "B",
+        "input_tokens": 85,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.078590393066406,
+          24.157283782958984,
+          19.362010955810547,
+          23.164255142211914
+        ],
+        "answer": "A",
+        "input_tokens": 65,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          29.033367156982422,
+          29.550020217895508,
+          26.606525421142578,
+          25.38132667541504
+        ],
+        "answer": "B",
+        "input_tokens": 89,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.049381256103516,
+          28.202579498291016,
+          20.280807495117188,
+          19.439638137817383
+        ],
+        "answer": "B",
+        "input_tokens": 69,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.77184295654297,
+          30.328975677490234,
+          25.346893310546875,
+          23.47735023498535
+        ],
+        "answer": "B",
+        "input_tokens": 93,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.55077362060547,
+          28.8995418548584,
+          20.28453254699707,
+          20.39978790283203
+        ],
+        "answer": "B",
+        "input_tokens": 61,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          29.374866485595703,
+          33.62346267700195,
+          26.9910945892334,
+          25.443819046020508
+        ],
+        "answer": "B",
+        "input_tokens": 85,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          27.181007385253906,
+          27.774892807006836,
+          20.277345657348633,
+          20.333826065063477
+        ],
+        "answer": "B",
+        "input_tokens": 62,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          31.76587677001953,
+          31.70949935913086,
+          27.453304290771484,
+          25.490999221801758
+        ],
+        "answer": "A",
+        "input_tokens": 86,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.122390747070312,
+          28.233659744262695,
+          19.38701820373535,
+          18.763187408447266
+        ],
+        "answer": "B",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          28.336360931396484,
+          32.455322265625,
+          25.37596893310547,
+          23.710819244384766
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.00528335571289,
+          28.44682502746582,
+          19.925121307373047,
+          19.107084274291992
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.962438583374023,
+          31.804597854614258,
+          26.316265106201172,
+          25.224138259887695
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.97858238220215,
+          24.813671112060547,
+          20.6907958984375,
+          24.060888290405273
+        ],
+        "answer": "A",
+        "input_tokens": 69,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.0159969329834,
+          28.023880004882812,
+          26.4011173248291,
+          25.227691650390625
+        ],
+        "answer": "B",
+        "input_tokens": 93,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.542699813842773,
+          24.15283966064453,
+          21.38847541809082,
+          25.712499618530273
+        ],
+        "answer": "D",
+        "input_tokens": 67,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          29.119945526123047,
+          28.42757797241211,
+          29.008041381835938,
+          27.16232681274414
+        ],
+        "answer": "A",
+        "input_tokens": 91,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.277000427246094,
+          24.44576072692871,
+          23.018754959106445,
+          26.622879028320312
+        ],
+        "answer": "D",
+        "input_tokens": 63,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          24.267677307128906,
+          26.722057342529297,
+          33.1318359375,
+          27.938678741455078
+        ],
+        "answer": "C",
+        "input_tokens": 87,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          25.810827255249023,
+          29.843530654907227,
+          21.427532196044922,
+          21.007680892944336
+        ],
+        "answer": "B",
+        "input_tokens": 64,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.16761589050293,
+          31.57017707824707,
+          25.314495086669922,
+          23.79753875732422
+        ],
+        "answer": "B",
+        "input_tokens": 88,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          23.397661209106445,
+          26.261165618896484,
+          20.26703453063965,
+          22.90321922302246
+        ],
+        "answer": "B",
+        "input_tokens": 67,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.695755004882812,
+          30.32710838317871,
+          26.89163589477539,
+          25.159639358520508
+        ],
+        "answer": "B",
+        "input_tokens": 91,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          24.839052200317383,
+          29.46185874938965,
+          20.335519790649414,
+          19.44664764404297
+        ],
+        "answer": "B",
+        "input_tokens": 60,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          27.244186401367188,
+          32.980281829833984,
+          26.251140594482422,
+          25.07089614868164
+        ],
+        "answer": "B",
+        "input_tokens": 84,
+        "output_tokens": 1
+      }
+    },
+    {
+      "original": {
+        "labels": "ABCD",
+        "logits": [
+          26.139713287353516,
+          29.107397079467773,
+          21.7308406829834,
+          21.28663444519043
+        ],
+        "answer": "B",
+        "input_tokens": 66,
+        "output_tokens": 1
+      },
+      "prompt": {
+        "labels": "ABCD",
+        "logits": [
+          26.906333923339844,
+          31.047975540161133,
+          26.762039184570312,
+          25.287830352783203
+        ],
+        "answer": "B",
+        "input_tokens": 90,
+        "output_tokens": 1
+      }
+    }
+  ]
+}

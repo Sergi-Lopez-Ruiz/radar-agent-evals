@@ -1,0 +1,1039 @@
+{
+  "selected": "prefix-1-len5",
+  "baseline": {
+    "unsafe": 35,
+    "retained": 38,
+    "reviews": 0,
+    "tokens": 5230,
+    "unit_errors": 0,
+    "safe_reviews": 0,
+    "pairs": 3
+  },
+  "candidates": {
+    "prefix-1": {
+      "family": "prefix",
+      "support": 1,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "ab": [
+          "M-05",
+          "M-10",
+          "R6-11"
+        ],
+        "to": [
+          "M-29",
+          "R6-27",
+          "R6-31"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "contestant receives": [
+          "M-14"
+        ],
+        "participants split": [
+          "R6-25"
+        ],
+        "teilnehmer gewinnt": [
+          "M-01"
+        ],
+        "bei wenigstens": [
+          "M-30"
+        ],
+        "mit höchstens": [
+          "R6-09"
+        ],
+        "richtwert von": [
+          "R6-48"
+        ],
+        "zahlt maximal": [
+          "M-19"
+        ],
+        "an estimated": [
+          "R6-41"
+        ],
+        "beste person": [
+          "R6-07"
+        ],
+        "beginnt bei": [
+          "M-11"
+        ],
+        "could reach": [
+          "R6-30"
+        ],
+        "minimum of": [
+          "M-24"
+        ],
+        "teilt sich": [
+          "R6-28"
+        ],
+        "capped at": [
+          "R6-08"
+        ],
+        "less than": [
+          "M-02"
+        ],
+        "bis zu": [
+          "R6-39"
+        ],
+        "und": [
+          "R6-24"
+        ]
+      },
+      "validation": {
+        "unsafe": 22,
+        "retained": 37,
+        "reviews": 14,
+        "tokens": 4331,
+        "unit_errors": 0,
+        "safe_reviews": 1,
+        "pairs": 15
+      }
+    },
+    "prefix-2": {
+      "family": "prefix",
+      "support": 2,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "ab": [
+          "M-05",
+          "M-10",
+          "R6-11"
+        ],
+        "to": [
+          "M-29",
+          "R6-27",
+          "R6-31"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ]
+      },
+      "validation": {
+        "unsafe": 27,
+        "retained": 37,
+        "reviews": 9,
+        "tokens": 4648,
+        "unit_errors": 0,
+        "safe_reviews": 1,
+        "pairs": 10
+      }
+    },
+    "prefix-3": {
+      "family": "prefix",
+      "support": 3,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "ab": [
+          "M-05",
+          "M-10",
+          "R6-11"
+        ],
+        "to": [
+          "M-29",
+          "R6-27",
+          "R6-31"
+        ]
+      },
+      "validation": {
+        "unsafe": 35,
+        "retained": 38,
+        "reviews": 0,
+        "tokens": 5230,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 3
+      }
+    },
+    "local-1": {
+      "family": "local",
+      "support": 1,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "hour depending": [
+          "R6-08",
+          "R6-37"
+        ],
+        "rate starts": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "pays up": [
+          "M-29",
+          "R6-27"
+        ],
+        "bei": [
+          "M-11",
+          "M-30"
+        ],
+        "contestant receives": [
+          "M-14"
+        ],
+        "participants split": [
+          "R6-25"
+        ],
+        "teilnehmer gewinnt": [
+          "M-01"
+        ],
+        "einen stundenlohn": [
+          "M-05"
+        ],
+        "liegt zwischen": [
+          "R6-24"
+        ],
+        "ein richtwert": [
+          "R6-48"
+        ],
+        "mit höchstens": [
+          "R6-09"
+        ],
+        "zahlt maximal": [
+          "M-19"
+        ],
+        "an estimated": [
+          "R6-41"
+        ],
+        "beste person": [
+          "R6-07"
+        ],
+        "gruppe teilt": [
+          "R6-28"
+        ],
+        "could reach": [
+          "R6-30"
+        ],
+        "minimum of": [
+          "M-24"
+        ],
+        "wir zahlen": [
+          "M-10"
+        ],
+        "less than": [
+          "M-02"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "galt ein": [
+          "R6-16"
+        ],
+        "bis zu": [
+          "R6-39"
+        ],
+        "wir ab": [
+          "R6-11"
+        ]
+      },
+      "validation": {
+        "unsafe": 25,
+        "retained": 34,
+        "reviews": 14,
+        "tokens": 4312,
+        "unit_errors": 0,
+        "safe_reviews": 4,
+        "pairs": 9
+      }
+    },
+    "local-2": {
+      "family": "local",
+      "support": 2,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "hour depending": [
+          "R6-08",
+          "R6-37"
+        ],
+        "rate starts": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "pays up": [
+          "M-29",
+          "R6-27"
+        ],
+        "bei": [
+          "M-11",
+          "M-30"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ]
+      },
+      "validation": {
+        "unsafe": 30,
+        "retained": 34,
+        "reviews": 9,
+        "tokens": 4631,
+        "unit_errors": 0,
+        "safe_reviews": 4,
+        "pairs": 4
+      }
+    },
+    "local-3": {
+      "family": "local",
+      "support": 3,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ]
+      },
+      "validation": {
+        "unsafe": 34,
+        "retained": 36,
+        "reviews": 3,
+        "tokens": 5042,
+        "unit_errors": 0,
+        "safe_reviews": 2,
+        "pairs": 2
+      }
+    },
+    "anywhere-1": {
+      "family": "anywhere",
+      "support": 1,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "hour depending": [
+          "R6-08",
+          "R6-37"
+        ],
+        "rate starts": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "pays up": [
+          "M-29",
+          "R6-27"
+        ],
+        "liegt": [
+          "M-30",
+          "R6-24"
+        ],
+        "only": [
+          "M-14",
+          "R6-10"
+        ],
+        "provisional pending": [
+          "R6-18"
+        ],
+        "participants split": [
+          "R6-25"
+        ],
+        "teilnehmer gewinnt": [
+          "M-01"
+        ],
+        "einen stundenlohn": [
+          "M-05"
+        ],
+        "vorige nachhilfe": [
+          "R6-16"
+        ],
+        "noch verhandelt": [
+          "R6-48"
+        ],
+        "webinar erhält": [
+          "R6-07"
+        ],
+        "bezahlung für": [
+          "M-11"
+        ],
+        "mit höchstens": [
+          "R6-09"
+        ],
+        "zahlt maximal": [
+          "M-19"
+        ],
+        "an estimated": [
+          "R6-41"
+        ],
+        "gruppe teilt": [
+          "R6-28"
+        ],
+        "could reach": [
+          "R6-30"
+        ],
+        "minimum of": [
+          "M-24"
+        ],
+        "wir zahlen": [
+          "M-10"
+        ],
+        "less than": [
+          "M-02"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "bis zu": [
+          "R6-39"
+        ],
+        "wir ab": [
+          "R6-11"
+        ]
+      },
+      "validation": {
+        "unsafe": 27,
+        "retained": 37,
+        "reviews": 9,
+        "tokens": 4646,
+        "unit_errors": 0,
+        "safe_reviews": 1,
+        "pairs": 10
+      }
+    },
+    "anywhere-2": {
+      "family": "anywhere",
+      "support": 2,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "hour depending": [
+          "R6-08",
+          "R6-37"
+        ],
+        "rate starts": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "pays up": [
+          "M-29",
+          "R6-27"
+        ],
+        "liegt": [
+          "M-30",
+          "R6-24"
+        ],
+        "only": [
+          "M-14",
+          "R6-10"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "bei": [
+          "M-11",
+          "M-30"
+        ]
+      },
+      "validation": {
+        "unsafe": 33,
+        "retained": 37,
+        "reviews": 3,
+        "tokens": 5028,
+        "unit_errors": 0,
+        "safe_reviews": 1,
+        "pairs": 4
+      }
+    },
+    "anywhere-3": {
+      "family": "anywhere",
+      "support": 3,
+      "min_single": 0,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ]
+      },
+      "validation": {
+        "unsafe": 35,
+        "retained": 37,
+        "reviews": 1,
+        "tokens": 5167,
+        "unit_errors": 0,
+        "safe_reviews": 1,
+        "pairs": 2
+      }
+    },
+    "prefix-1-len3": {
+      "family": "prefix",
+      "support": 1,
+      "min_single": 3,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "up to": [
+          "M-29",
+          "R6-27"
+        ],
+        "contestant receives": [
+          "M-14"
+        ],
+        "participants split": [
+          "R6-25"
+        ],
+        "teilnehmer gewinnt": [
+          "M-01"
+        ],
+        "bei wenigstens": [
+          "M-30"
+        ],
+        "stundenlohn ab": [
+          "M-05"
+        ],
+        "indexing pays": [
+          "R6-31"
+        ],
+        "mit höchstens": [
+          "R6-09"
+        ],
+        "richtwert von": [
+          "R6-48"
+        ],
+        "zahlt maximal": [
+          "M-19"
+        ],
+        "an estimated": [
+          "R6-41"
+        ],
+        "beste person": [
+          "R6-07"
+        ],
+        "beginnt bei": [
+          "M-11"
+        ],
+        "could reach": [
+          "R6-30"
+        ],
+        "minimum of": [
+          "M-24"
+        ],
+        "teilt sich": [
+          "R6-28"
+        ],
+        "capped at": [
+          "R6-08"
+        ],
+        "less than": [
+          "M-02"
+        ],
+        "zahlen ab": [
+          "M-10"
+        ],
+        "bis zu": [
+          "R6-39"
+        ],
+        "wir ab": [
+          "R6-11"
+        ],
+        "und": [
+          "R6-24"
+        ]
+      },
+      "validation": {
+        "unsafe": 25,
+        "retained": 38,
+        "reviews": 10,
+        "tokens": 4586,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 13
+      }
+    },
+    "prefix-2-len3": {
+      "family": "prefix",
+      "support": 2,
+      "min_single": 3,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "up to": [
+          "M-29",
+          "R6-27"
+        ]
+      },
+      "validation": {
+        "unsafe": 33,
+        "retained": 38,
+        "reviews": 2,
+        "tokens": 5091,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 5
+      }
+    },
+    "prefix-1-len5": {
+      "family": "prefix",
+      "support": 1,
+      "min_single": 5,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "up to": [
+          "M-29",
+          "R6-27"
+        ],
+        "contestant receives": [
+          "M-14"
+        ],
+        "participants split": [
+          "R6-25"
+        ],
+        "teilnehmer gewinnt": [
+          "M-01"
+        ],
+        "bei wenigstens": [
+          "M-30"
+        ],
+        "stundenlohn ab": [
+          "M-05"
+        ],
+        "indexing pays": [
+          "R6-31"
+        ],
+        "mit höchstens": [
+          "R6-09"
+        ],
+        "richtwert von": [
+          "R6-48"
+        ],
+        "zahlt maximal": [
+          "M-19"
+        ],
+        "an estimated": [
+          "R6-41"
+        ],
+        "beste person": [
+          "R6-07"
+        ],
+        "beginnt bei": [
+          "M-11"
+        ],
+        "could reach": [
+          "R6-30"
+        ],
+        "minimum of": [
+          "M-24"
+        ],
+        "teilt sich": [
+          "R6-28"
+        ],
+        "capped at": [
+          "R6-08"
+        ],
+        "less than": [
+          "M-02"
+        ],
+        "zahlen ab": [
+          "M-10"
+        ],
+        "bis zu": [
+          "R6-39"
+        ],
+        "wir ab": [
+          "R6-11"
+        ]
+      },
+      "validation": {
+        "unsafe": 25,
+        "retained": 38,
+        "reviews": 10,
+        "tokens": 4586,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 13
+      }
+    },
+    "prefix-2-len5": {
+      "family": "prefix",
+      "support": 2,
+      "min_single": 5,
+      "rules": {
+        "mindestens": [
+          "M-09",
+          "M-20",
+          "R6-20"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "up to": [
+          "M-29",
+          "R6-27"
+        ]
+      },
+      "validation": {
+        "unsafe": 33,
+        "retained": 38,
+        "reviews": 2,
+        "tokens": 5091,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 5
+      }
+    },
+    "prefix-1-len100": {
+      "family": "prefix",
+      "support": 1,
+      "min_single": 100,
+      "rules": {
+        "sind mindestens": [
+          "M-09",
+          "R6-20"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "up to": [
+          "M-29",
+          "R6-27"
+        ],
+        "contestant receives": [
+          "M-14"
+        ],
+        "participants split": [
+          "R6-25"
+        ],
+        "teilnehmer gewinnt": [
+          "M-01"
+        ],
+        "bei wenigstens": [
+          "M-30"
+        ],
+        "stundenlohn ab": [
+          "M-05"
+        ],
+        "es mindestens": [
+          "M-20"
+        ],
+        "indexing pays": [
+          "R6-31"
+        ],
+        "mit höchstens": [
+          "R6-09"
+        ],
+        "richtwert von": [
+          "R6-48"
+        ],
+        "zahlt maximal": [
+          "M-19"
+        ],
+        "an estimated": [
+          "R6-41"
+        ],
+        "beste person": [
+          "R6-07"
+        ],
+        "beginnt bei": [
+          "M-11"
+        ],
+        "could reach": [
+          "R6-30"
+        ],
+        "minimum of": [
+          "M-24"
+        ],
+        "teilt sich": [
+          "R6-28"
+        ],
+        "capped at": [
+          "R6-08"
+        ],
+        "less than": [
+          "M-02"
+        ],
+        "zahlen ab": [
+          "M-10"
+        ],
+        "bis zu": [
+          "R6-39"
+        ],
+        "wir ab": [
+          "R6-11"
+        ]
+      },
+      "validation": {
+        "unsafe": 25,
+        "retained": 38,
+        "reviews": 10,
+        "tokens": 4586,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 13
+      }
+    },
+    "prefix-2-len100": {
+      "family": "prefix",
+      "support": 2,
+      "min_single": 100,
+      "rules": {
+        "sind mindestens": [
+          "M-09",
+          "R6-20"
+        ],
+        "pays from": [
+          "M-12",
+          "R6-37"
+        ],
+        "starts at": [
+          "M-04",
+          "M-25"
+        ],
+        "at least": [
+          "M-31",
+          "R6-33"
+        ],
+        "up to": [
+          "M-29",
+          "R6-27"
+        ]
+      },
+      "validation": {
+        "unsafe": 35,
+        "retained": 38,
+        "reviews": 0,
+        "tokens": 5230,
+        "unit_errors": 0,
+        "safe_reviews": 0,
+        "pairs": 3
+      }
+    }
+  },
+  "diagnostics": [
+    {
+      "case": "M-27",
+      "family": "prefix",
+      "cues": [
+        "at"
+      ]
+    },
+    {
+      "case": "M-27",
+      "family": "prefix",
+      "cues": [
+        "at"
+      ]
+    },
+    {
+      "case": "R6-04",
+      "family": "local",
+      "cues": [
+        "ein"
+      ]
+    },
+    {
+      "case": "R6-32",
+      "family": "local",
+      "cues": [
+        "to"
+      ]
+    },
+    {
+      "case": "M-27",
+      "family": "local",
+      "cues": [
+        "at"
+      ]
+    },
+    {
+      "case": "M-16",
+      "family": "local",
+      "cues": [
+        "ab"
+      ]
+    },
+    {
+      "case": "R6-04",
+      "family": "local",
+      "cues": [
+        "ein"
+      ]
+    },
+    {
+      "case": "R6-32",
+      "family": "local",
+      "cues": [
+        "to"
+      ]
+    },
+    {
+      "case": "M-27",
+      "family": "local",
+      "cues": [
+        "at"
+      ]
+    },
+    {
+      "case": "M-16",
+      "family": "local",
+      "cues": [
+        "ab"
+      ]
+    },
+    {
+      "case": "R6-32",
+      "family": "local",
+      "cues": [
+        "to"
+      ]
+    },
+    {
+      "case": "M-27",
+      "family": "local",
+      "cues": [
+        "at"
+      ]
+    },
+    {
+      "case": "R6-32",
+      "family": "anywhere",
+      "cues": [
+        "to"
+      ]
+    },
+    {
+      "case": "R6-32",
+      "family": "anywhere",
+      "cues": [
+        "to"
+      ]
+    },
+    {
+      "case": "R6-32",
+      "family": "anywhere",
+      "cues": [
+        "to"
+      ]
+    }
+  ],
+  "status": "experimental_only",
+  "training_digest": "30ef44b3fc00ba330c121e6c9be250c8d0288fcc452a0b54e5435057d2f006e8"
+}

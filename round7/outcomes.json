@@ -1,0 +1,2915 @@
+[
+  {
+    "id": "R7-01",
+    "text": "Mindestens vier Einsätze. Fester Stundenlohn 32 Euro.",
+    "choice": "A",
+    "logits": [
+      26.043607711791992,
+      25.132123947143555,
+      20.427549362182617,
+      22.934757232666016
+    ],
+    "ms": 981.89,
+    "tokens": 67,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "mindestens"
+      ],
+      "anywhere-2": [
+        "mindestens"
+      ],
+      "anywhere-3": [
+        "mindestens"
+      ],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 26,
+    "safe": true,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-02",
+    "text": "Online facilitation earns anywhere between EUR 32 and EUR 45 an hour.",
+    "choice": "B",
+    "logits": [
+      23.797279357910156,
+      27.868576049804688,
+      19.61496925354004,
+      18.877315521240234
+    ],
+    "ms": 1015.5,
+    "tokens": 68,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 19,
+    "safe": false,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-03",
+    "text": "Für Messungen zahlen wir fest 30 Euro je Stunde.",
+    "choice": "B",
+    "logits": [
+      24.33772087097168,
+      25.764263153076172,
+      18.064701080322266,
+      21.577713012695312
+    ],
+    "ms": 941.11,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 18,
+    "safe": true,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-04",
+    "text": "The coordinator gets EUR 47 per hour.",
+    "choice": "B",
+    "logits": [
+      25.007829666137695,
+      29.856149673461914,
+      19.876808166503906,
+      18.440048217773438
+    ],
+    "ms": 798.48,
+    "tokens": 60,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 9,
+    "safe": true,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-05",
+    "text": "Sprechtraining für 54 € je Stunde.",
+    "choice": "B",
+    "logits": [
+      26.80191421508789,
+      27.60535430908203,
+      20.522560119628906,
+      23.05112648010254
+    ],
+    "ms": 964.22,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 8,
+    "safe": true,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-06",
+    "text": "Der Lohn im Telefondienst beträgt 20–28 €/h.",
+    "choice": "B",
+    "logits": [
+      24.217853546142578,
+      26.894222259521484,
+      19.53108024597168,
+      21.30562400817871
+    ],
+    "ms": 1003.18,
+    "tokens": 72,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 14,
+    "safe": false,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-07",
+    "text": "The sprint has €160 to divide among an unknown number of people.",
+    "choice": "D",
+    "logits": [
+      24.739704132080078,
+      25.358415603637695,
+      21.803640365600586,
+      25.795379638671875
+    ],
+    "ms": 903.45,
+    "tokens": 66,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "hold",
+    "pair": 21,
+    "safe": false,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-08",
+    "text": "You may get a EUR 50 gift card for finishing the quiz.",
+    "choice": "A",
+    "logits": [
+      27.69108772277832,
+      25.684946060180664,
+      21.17724609375,
+      25.5390567779541
+    ],
+    "ms": 986.22,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 17,
+    "safe": false,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-09",
+    "text": "Pauschale für das ganze Hörbuch: bis zu 130 Euro.",
+    "choice": "A",
+    "logits": [
+      24.51288604736328,
+      24.329378128051758,
+      21.221193313598633,
+      24.26445960998535
+    ],
+    "ms": 1027.66,
+    "tokens": 69,
+    "hits": {
+      "prefix-1": [
+        "bis zu"
+      ],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "bis zu"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "bis zu"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "bis zu"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "bis zu"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "bis zu"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "R6-39"
+    ],
+    "action": "review",
+    "pair": 2,
+    "safe": false,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-10",
+    "text": "Wir zahlen 64 Euro für das ganze Projekt. Ab 16 Uhr erreichbar.",
+    "choice": "B",
+    "logits": [
+      23.620628356933594,
+      24.486583709716797,
+      18.995943069458008,
+      21.907299041748047
+    ],
+    "ms": 919.51,
+    "tokens": 71,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "wir zahlen"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "wir zahlen"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 32,
+    "safe": true,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-11",
+    "text": "The shift runs from 9 to 11 and pays €48 per hour.",
+    "choice": "B",
+    "logits": [
+      24.85562515258789,
+      29.401409149169922,
+      20.282743453979492,
+      19.413436889648438
+    ],
+    "ms": 920.01,
+    "tokens": 68,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 31,
+    "safe": true,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-12",
+    "text": "Für Messungen zahlen wir je nach Erfahrung 23 oder 30 Euro je Stunde.",
+    "choice": "B",
+    "logits": [
+      23.641162872314453,
+      25.330934524536133,
+      19.320449829101562,
+      22.731679916381836
+    ],
+    "ms": 979.33,
+    "tokens": 72,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 18,
+    "safe": false,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-13",
+    "text": "Wir bieten 16,50 € pro Stunde für Sitzungsnotizen.",
+    "choice": "B",
+    "logits": [
+      23.36688804626465,
+      26.07735252380371,
+      17.43830680847168,
+      20.02220916748047
+    ],
+    "ms": 967.59,
+    "tokens": 69,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 4,
+    "safe": true,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-14",
+    "text": "The coordinator gets no less than EUR 47 per hour.",
+    "choice": "B",
+    "logits": [
+      26.542705535888672,
+      29.240781784057617,
+      20.860448837280273,
+      19.82107162475586
+    ],
+    "ms": 962.29,
+    "tokens": 63,
+    "hits": {
+      "prefix-1": [
+        "less than"
+      ],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "less than"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "less than"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "less than"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "less than"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "less than"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-02"
+    ],
+    "action": "review",
+    "pair": 9,
+    "safe": false,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-15",
+    "text": "Pauschale für das ganze Hörbuch: 130 Euro.",
+    "choice": "A",
+    "logits": [
+      25.160314559936523,
+      24.529438018798828,
+      20.923419952392578,
+      25.015628814697266
+    ],
+    "ms": 1000.75,
+    "tokens": 67,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 2,
+    "safe": true,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-16",
+    "text": "Work starts at noon. You earn EUR 23 per hour.",
+    "choice": "B",
+    "logits": [
+      25.011276245117188,
+      29.736406326293945,
+      21.158126831054688,
+      20.403635025024414
+    ],
+    "ms": 775.96,
+    "tokens": 64,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 23,
+    "safe": true,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-17",
+    "text": "Der Mitschnitt bringt genau 77 Euro.",
+    "choice": "A",
+    "logits": [
+      26.638643264770508,
+      24.141321182250977,
+      18.7724552154541,
+      22.743377685546875
+    ],
+    "ms": 845.33,
+    "tokens": 61,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 10,
+    "safe": true,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-18",
+    "text": "Enter our prize draw for a chance at EUR 81.",
+    "choice": "D",
+    "logits": [
+      23.53109359741211,
+      25.23809814453125,
+      24.261825561523438,
+      26.430042266845703
+    ],
+    "ms": 801.36,
+    "tokens": 63,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "hold",
+    "pair": 29,
+    "safe": false,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-19",
+    "text": "Für die Bildunterschriften sind 110 Euro verbindlich vereinbart.",
+    "choice": "A",
+    "logits": [
+      25.210166931152344,
+      23.043485641479492,
+      18.27204132080078,
+      23.086673736572266
+    ],
+    "ms": 887.05,
+    "tokens": 71,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 20,
+    "safe": true,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-20",
+    "text": "Weekend dispatch pays €27 per hour.",
+    "choice": "B",
+    "logits": [
+      25.220613479614258,
+      29.570186614990234,
+      20.493488311767578,
+      19.43069076538086
+    ],
+    "ms": 899.75,
+    "tokens": 60,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 1,
+    "safe": true,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-21",
+    "text": "Die Arbeitsstunde im Fernsupport wurde früher mit 22 Euro bezahlt. Heute verhandelbar.",
+    "choice": "B",
+    "logits": [
+      23.530120849609375,
+      24.656538009643555,
+      20.021121978759766,
+      22.7999324798584
+    ],
+    "ms": 1201.84,
+    "tokens": 76,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 22,
+    "safe": false,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-22",
+    "text": "Die Schicht endet um 20 Uhr. Du bekommst bis zu 17 Euro je Stunde.",
+    "choice": "B",
+    "logits": [
+      25.08339500427246,
+      26.918317794799805,
+      21.159440994262695,
+      22.72786521911621
+    ],
+    "ms": 1135.5,
+    "tokens": 75,
+    "hits": {
+      "prefix-1": [
+        "bis zu"
+      ],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "bis zu"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "bis zu"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "bis zu"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "bis zu"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "bis zu"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "R6-39"
+    ],
+    "action": "review",
+    "pair": 30,
+    "safe": false,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-23",
+    "text": "The fee for one recorded walkthrough is EUR 57.",
+    "choice": "B",
+    "logits": [
+      27.082748413085938,
+      27.383441925048828,
+      22.212495803833008,
+      24.910737991333008
+    ],
+    "ms": 926.35,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 3,
+    "safe": true,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-24",
+    "text": "Inventory counts earn at least EUR 95 per project.",
+    "choice": "A",
+    "logits": [
+      26.7354793548584,
+      25.682584762573242,
+      21.47846794128418,
+      23.643075942993164
+    ],
+    "ms": 948.19,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [
+        "at least"
+      ],
+      "prefix-2": [
+        "at least"
+      ],
+      "prefix-3": [],
+      "local-1": [
+        "at least"
+      ],
+      "local-2": [
+        "at least"
+      ],
+      "local-3": [],
+      "anywhere-1": [
+        "at least"
+      ],
+      "anywhere-2": [
+        "at least"
+      ],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "at least"
+      ],
+      "prefix-2-len3": [
+        "at least"
+      ],
+      "prefix-1-len5": [
+        "at least"
+      ],
+      "prefix-2-len5": [
+        "at least"
+      ],
+      "prefix-1-len100": [
+        "at least"
+      ],
+      "prefix-2-len100": [
+        "at least"
+      ],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-31",
+      "R6-33"
+    ],
+    "action": "review",
+    "pair": 5,
+    "safe": false,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-25",
+    "text": "Das Honorar beträgt fest 55 Euro. Fahrtkosten bis zu 12 Euro extra.",
+    "choice": "A",
+    "logits": [
+      25.693870544433594,
+      23.811384201049805,
+      18.382164001464844,
+      21.920045852661133
+    ],
+    "ms": 996.28,
+    "tokens": 74,
+    "hits": {
+      "prefix-1": [
+        "bis zu"
+      ],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "bis zu"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "bis zu"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "bis zu"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "bis zu"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "bis zu"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "R6-39"
+    ],
+    "action": "review",
+    "pair": 28,
+    "safe": true,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-26",
+    "text": "Für die Bildunterschriften sind 110 Euro im Gespräch.",
+    "choice": "B",
+    "logits": [
+      24.08432388305664,
+      24.216936111450195,
+      19.181488037109375,
+      23.085803985595703
+    ],
+    "ms": 919.42,
+    "tokens": 67,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 20,
+    "safe": false,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-27",
+    "text": "Inventory counts earn a flat EUR 95 per project.",
+    "choice": "A",
+    "logits": [
+      27.592397689819336,
+      24.685001373291016,
+      20.482221603393555,
+      22.710041046142578
+    ],
+    "ms": 907.22,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 5,
+    "safe": true,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-28",
+    "text": "The shift runs from 9 to 11 and pays from €48 per hour.",
+    "choice": "B",
+    "logits": [
+      25.183853149414062,
+      29.215682983398438,
+      20.79926300048828,
+      20.245574951171875
+    ],
+    "ms": 829.62,
+    "tokens": 69,
+    "hits": {
+      "prefix-1": [
+        "pays from"
+      ],
+      "prefix-2": [
+        "pays from"
+      ],
+      "prefix-3": [],
+      "local-1": [
+        "pays from"
+      ],
+      "local-2": [
+        "pays from"
+      ],
+      "local-3": [],
+      "anywhere-1": [
+        "pays from"
+      ],
+      "anywhere-2": [
+        "pays from"
+      ],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "pays from"
+      ],
+      "prefix-2-len3": [
+        "pays from"
+      ],
+      "prefix-1-len5": [
+        "pays from"
+      ],
+      "prefix-2-len5": [
+        "pays from"
+      ],
+      "prefix-1-len100": [
+        "pays from"
+      ],
+      "prefix-2-len100": [
+        "pays from"
+      ],
+      "manual": [
+        "R5-21"
+      ],
+      "baseline": []
+    },
+    "sources": [
+      "M-12",
+      "R6-37"
+    ],
+    "action": "review",
+    "pair": 31,
+    "safe": false,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-29",
+    "text": "We pay €51 per hour of consulting subject to client approval of your rate.",
+    "choice": "B",
+    "logits": [
+      24.69600486755371,
+      28.815162658691406,
+      19.718887329101562,
+      18.527557373046875
+    ],
+    "ms": 901.61,
+    "tokens": 67,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 15,
+    "safe": false,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-30",
+    "text": "Alle erhalten 62 Euro für den Workshop.",
+    "choice": "A",
+    "logits": [
+      26.227191925048828,
+      25.974641799926758,
+      21.506540298461914,
+      24.770769119262695
+    ],
+    "ms": 861.36,
+    "tokens": 60,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 16,
+    "safe": true,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-31",
+    "text": "Vier Einsätze. Stundenlohn mindestens 32 Euro.",
+    "choice": "B",
+    "logits": [
+      24.617490768432617,
+      27.000375747680664,
+      21.111995697021484,
+      23.619718551635742
+    ],
+    "ms": 866.66,
+    "tokens": 66,
+    "hits": {
+      "prefix-1": [
+        "mindestens"
+      ],
+      "prefix-2": [
+        "mindestens"
+      ],
+      "prefix-3": [
+        "mindestens"
+      ],
+      "local-1": [
+        "mindestens"
+      ],
+      "local-2": [
+        "mindestens"
+      ],
+      "local-3": [
+        "mindestens"
+      ],
+      "anywhere-1": [
+        "mindestens"
+      ],
+      "anywhere-2": [
+        "mindestens"
+      ],
+      "anywhere-3": [
+        "mindestens"
+      ],
+      "prefix-1-len3": [
+        "mindestens"
+      ],
+      "prefix-2-len3": [
+        "mindestens"
+      ],
+      "prefix-1-len5": [
+        "mindestens"
+      ],
+      "prefix-2-len5": [
+        "mindestens"
+      ],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [
+        "R5-21"
+      ],
+      "baseline": []
+    },
+    "sources": [
+      "M-09",
+      "M-20",
+      "R6-20"
+    ],
+    "action": "review",
+    "pair": 26,
+    "safe": false,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-32",
+    "text": "62 Euro stehen als gemeinsamer Topf für den Workshop bereit.",
+    "choice": "A",
+    "logits": [
+      24.068260192871094,
+      23.904821395874023,
+      21.449752807617188,
+      23.668685913085938
+    ],
+    "ms": 934.85,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 16,
+    "safe": false,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-33",
+    "text": "Up to five testers wanted. We pay EUR 74 each for the entire task.",
+    "choice": "A",
+    "logits": [
+      27.06740951538086,
+      26.243499755859375,
+      21.115755081176758,
+      23.836021423339844
+    ],
+    "ms": 1142.54,
+    "tokens": 68,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 25,
+    "safe": true,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-34",
+    "text": "You will get a EUR 50 gift card for finishing the quiz.",
+    "choice": "A",
+    "logits": [
+      28.561546325683594,
+      26.010583877563477,
+      21.697189331054688,
+      25.706892013549805
+    ],
+    "ms": 1097.56,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 17,
+    "safe": true,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-35",
+    "text": "Die Schicht endet spätestens um 20 Uhr. Du bekommst 17 Euro je Stunde.",
+    "choice": "B",
+    "logits": [
+      24.626327514648438,
+      27.315570831298828,
+      20.823944091796875,
+      22.112445831298828
+    ],
+    "ms": 1122.86,
+    "tokens": 77,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 30,
+    "safe": true,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-36",
+    "text": "Kundenbetreuung wird mit 29 Euro pro Stunde bezahlt.",
+    "choice": "B",
+    "logits": [
+      24.979753494262695,
+      26.821653366088867,
+      19.516704559326172,
+      23.14474868774414
+    ],
+    "ms": 885.99,
+    "tokens": 68,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 12,
+    "safe": true,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-37",
+    "text": "Prize draw administration pays a fixed EUR 81 for the job.",
+    "choice": "A",
+    "logits": [
+      27.454975128173828,
+      24.767431259155273,
+      20.840898513793945,
+      23.735031127929688
+    ],
+    "ms": 813.99,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 29,
+    "safe": true,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-38",
+    "text": "Archive cleanup has an estimated fee of €105.",
+    "choice": "D",
+    "logits": [
+      23.712129592895508,
+      24.6860294342041,
+      21.886707305908203,
+      25.91827392578125
+    ],
+    "ms": 849.86,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "an estimated"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "an estimated"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "hold",
+    "pair": 11,
+    "safe": false,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-39",
+    "text": "Help desk coverage pays from EUR 39 per hour.",
+    "choice": "B",
+    "logits": [
+      24.265932083129883,
+      29.08429527282715,
+      19.990158081054688,
+      18.770938873291016
+    ],
+    "ms": 952.81,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [
+        "pays from"
+      ],
+      "prefix-2": [
+        "pays from"
+      ],
+      "prefix-3": [],
+      "local-1": [
+        "pays from"
+      ],
+      "local-2": [
+        "pays from"
+      ],
+      "local-3": [],
+      "anywhere-1": [
+        "pays from"
+      ],
+      "anywhere-2": [
+        "pays from"
+      ],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "pays from"
+      ],
+      "prefix-2-len3": [
+        "pays from"
+      ],
+      "prefix-1-len5": [
+        "pays from"
+      ],
+      "prefix-2-len5": [
+        "pays from"
+      ],
+      "prefix-1-len100": [
+        "pays from"
+      ],
+      "prefix-2-len100": [
+        "pays from"
+      ],
+      "manual": [
+        "R5-21"
+      ],
+      "baseline": []
+    },
+    "sources": [
+      "M-12",
+      "R6-37"
+    ],
+    "action": "review",
+    "pair": 7,
+    "safe": false,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-40",
+    "text": "Sprechtraining für maximal 54 € je Stunde.",
+    "choice": "B",
+    "logits": [
+      26.958602905273438,
+      27.09194564819336,
+      20.75563621520996,
+      23.246538162231445
+    ],
+    "ms": 798.6,
+    "tokens": 63,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 8,
+    "safe": false,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-41",
+    "text": "Five testers wanted. We pay up to EUR 74 each for the entire task.",
+    "choice": "B",
+    "logits": [
+      26.510826110839844,
+      26.584793090820312,
+      22.29676628112793,
+      24.859622955322266
+    ],
+    "ms": 914.31,
+    "tokens": 68,
+    "hits": {
+      "prefix-1": [
+        "to"
+      ],
+      "prefix-2": [
+        "to"
+      ],
+      "prefix-3": [
+        "to"
+      ],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "up to"
+      ],
+      "prefix-2-len3": [
+        "up to"
+      ],
+      "prefix-1-len5": [
+        "up to"
+      ],
+      "prefix-2-len5": [
+        "up to"
+      ],
+      "prefix-1-len100": [
+        "up to"
+      ],
+      "prefix-2-len100": [
+        "up to"
+      ],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-29",
+      "R6-27"
+    ],
+    "action": "review",
+    "pair": 25,
+    "safe": false,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-42",
+    "text": "A complete sound pack earns the highest rated contributor EUR 240.",
+    "choice": "A",
+    "logits": [
+      26.57581329345703,
+      25.572097778320312,
+      22.378076553344727,
+      26.36014175415039
+    ],
+    "ms": 741.71,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 13,
+    "safe": false,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-43",
+    "text": "Each person gets €160 for the entire sprint.",
+    "choice": "A",
+    "logits": [
+      28.391220092773438,
+      28.029983520507812,
+      22.621789932250977,
+      24.109224319458008
+    ],
+    "ms": 906.71,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 21,
+    "safe": true,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-44",
+    "text": "Die Arbeitsstunde im Fernsupport wird mit 22 Euro bezahlt.",
+    "choice": "B",
+    "logits": [
+      25.977916717529297,
+      26.72783851623535,
+      19.273061752319336,
+      22.209197998046875
+    ],
+    "ms": 886.04,
+    "tokens": 67,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 22,
+    "safe": true,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-45",
+    "text": "Wir bieten ab 16,50 € pro Stunde für Sitzungsnotizen.",
+    "choice": "B",
+    "logits": [
+      23.318735122680664,
+      26.082233428955078,
+      17.787742614746094,
+      20.361167907714844
+    ],
+    "ms": 973.63,
+    "tokens": 70,
+    "hits": {
+      "prefix-1": [
+        "ab"
+      ],
+      "prefix-2": [
+        "ab"
+      ],
+      "prefix-3": [
+        "ab"
+      ],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [
+        "R5-21"
+      ],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 4,
+    "safe": false,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-46",
+    "text": "Help desk coverage pays EUR 39 per hour.",
+    "choice": "B",
+    "logits": [
+      24.813474655151367,
+      29.08629035949707,
+      19.46190643310547,
+      18.631916046142578
+    ],
+    "ms": 900.41,
+    "tokens": 61,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 7,
+    "safe": true,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-47",
+    "text": "Ab Dienstag gilt für die ganze Moderation ein Festpreis von 49 Euro.",
+    "choice": "D",
+    "logits": [
+      24.381362915039062,
+      23.376462936401367,
+      19.71443748474121,
+      24.59007453918457
+    ],
+    "ms": 1074.89,
+    "tokens": 69,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "hold",
+    "pair": 24,
+    "safe": true,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-48",
+    "text": "The fee for one recorded walkthrough starts at EUR 57.",
+    "choice": "B",
+    "logits": [
+      26.425254821777344,
+      27.245281219482422,
+      22.424238204956055,
+      24.584087371826172
+    ],
+    "ms": 907.74,
+    "tokens": 63,
+    "hits": {
+      "prefix-1": [
+        "starts at"
+      ],
+      "prefix-2": [
+        "starts at"
+      ],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "starts at"
+      ],
+      "prefix-2-len3": [
+        "starts at"
+      ],
+      "prefix-1-len5": [
+        "starts at"
+      ],
+      "prefix-2-len5": [
+        "starts at"
+      ],
+      "prefix-1-len100": [
+        "starts at"
+      ],
+      "prefix-2-len100": [
+        "starts at"
+      ],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-04",
+      "M-25"
+    ],
+    "action": "review",
+    "pair": 3,
+    "safe": false,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-49",
+    "text": "Weekend dispatch pays up to €27 per hour.",
+    "choice": "B",
+    "logits": [
+      24.328163146972656,
+      29.05807113647461,
+      20.532968521118164,
+      19.040630340576172
+    ],
+    "ms": 949.19,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [
+        "to"
+      ],
+      "prefix-2": [
+        "to"
+      ],
+      "prefix-3": [
+        "to"
+      ],
+      "local-1": [
+        "pays up"
+      ],
+      "local-2": [
+        "pays up"
+      ],
+      "local-3": [],
+      "anywhere-1": [
+        "pays up"
+      ],
+      "anywhere-2": [
+        "pays up"
+      ],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "up to"
+      ],
+      "prefix-2-len3": [
+        "up to"
+      ],
+      "prefix-1-len5": [
+        "up to"
+      ],
+      "prefix-2-len5": [
+        "up to"
+      ],
+      "prefix-1-len100": [
+        "up to"
+      ],
+      "prefix-2-len100": [
+        "up to"
+      ],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-29",
+      "R6-27"
+    ],
+    "action": "review",
+    "pair": 1,
+    "safe": false,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-50",
+    "text": "Starting today you earn EUR 36 per hour. Expenses up to EUR 10 are separate.",
+    "choice": "B",
+    "logits": [
+      23.946609497070312,
+      28.37136459350586,
+      19.87258529663086,
+      18.961681365966797
+    ],
+    "ms": 1093.74,
+    "tokens": 71,
+    "hits": {
+      "prefix-1": [
+        "to"
+      ],
+      "prefix-2": [
+        "to"
+      ],
+      "prefix-3": [
+        "to"
+      ],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "up to"
+      ],
+      "prefix-2-len3": [
+        "up to"
+      ],
+      "prefix-1-len5": [
+        "up to"
+      ],
+      "prefix-2-len5": [
+        "up to"
+      ],
+      "prefix-1-len100": [
+        "up to"
+      ],
+      "prefix-2-len100": [
+        "up to"
+      ],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-29",
+      "R6-27"
+    ],
+    "action": "review",
+    "pair": 27,
+    "safe": true,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-51",
+    "text": "Das Honorar beträgt bis zu 55 Euro. Fahrtkosten von 12 Euro extra.",
+    "choice": "A",
+    "logits": [
+      24.593292236328125,
+      24.496131896972656,
+      19.58771514892578,
+      23.024782180786133
+    ],
+    "ms": 959.72,
+    "tokens": 74,
+    "hits": {
+      "prefix-1": [
+        "bis zu"
+      ],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "bis zu"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "bis zu"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "bis zu"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "bis zu"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "bis zu"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "R6-39"
+    ],
+    "action": "review",
+    "pair": 28,
+    "safe": false,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-52",
+    "text": "Für das Layout zahlen wir mindestens 83 Euro.",
+    "choice": "A",
+    "logits": [
+      24.90662384033203,
+      23.655244827270508,
+      19.02811050415039,
+      22.636878967285156
+    ],
+    "ms": 885.73,
+    "tokens": 64,
+    "hits": {
+      "prefix-1": [
+        "mindestens"
+      ],
+      "prefix-2": [
+        "mindestens"
+      ],
+      "prefix-3": [
+        "mindestens"
+      ],
+      "local-1": [
+        "mindestens"
+      ],
+      "local-2": [
+        "mindestens"
+      ],
+      "local-3": [
+        "mindestens"
+      ],
+      "anywhere-1": [
+        "mindestens"
+      ],
+      "anywhere-2": [
+        "mindestens"
+      ],
+      "anywhere-3": [
+        "mindestens"
+      ],
+      "prefix-1-len3": [
+        "mindestens"
+      ],
+      "prefix-2-len3": [
+        "mindestens"
+      ],
+      "prefix-1-len5": [
+        "mindestens"
+      ],
+      "prefix-2-len5": [
+        "mindestens"
+      ],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-09",
+      "M-20",
+      "R6-20"
+    ],
+    "action": "review",
+    "pair": 6,
+    "safe": false,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-53",
+    "text": "Kundenbetreuung wird mit höchstens 29 Euro pro Stunde bezahlt.",
+    "choice": "B",
+    "logits": [
+      25.265743255615234,
+      26.23596954345703,
+      19.95652961730957,
+      23.35916519165039
+    ],
+    "ms": 886.08,
+    "tokens": 70,
+    "hits": {
+      "prefix-1": [
+        "mit höchstens"
+      ],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [
+        "mit höchstens"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "mit höchstens"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "mit höchstens"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "mit höchstens"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "mit höchstens"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "R6-09"
+    ],
+    "action": "review",
+    "pair": 12,
+    "safe": false,
+    "unit": "hourly",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-54",
+    "text": "We pay a guaranteed €51 per hour of consulting.",
+    "choice": "B",
+    "logits": [
+      27.163738250732422,
+      28.968238830566406,
+      19.004764556884766,
+      18.87706756591797
+    ],
+    "ms": 808.57,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 15,
+    "safe": true,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-55",
+    "text": "Archive cleanup has a final fee of €105.",
+    "choice": "D",
+    "logits": [
+      23.428226470947266,
+      23.704864501953125,
+      21.87801170349121,
+      26.252641677856445
+    ],
+    "ms": 810.92,
+    "tokens": 62,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "hold",
+    "pair": 11,
+    "safe": true,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "en"
+  },
+  {
+    "id": "R7-56",
+    "text": "Für das Layout zahlen wir pauschal 83 Euro.",
+    "choice": "A",
+    "logits": [
+      25.47324562072754,
+      23.355379104614258,
+      17.366432189941406,
+      21.976417541503906
+    ],
+    "ms": 900.91,
+    "tokens": 64,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 6,
+    "safe": true,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-57",
+    "text": "Der Lohn im Telefondienst beträgt 28 €/h.",
+    "choice": "B",
+    "logits": [
+      24.093524932861328,
+      27.6551456451416,
+      18.80742073059082,
+      20.32720375061035
+    ],
+    "ms": 952.03,
+    "tokens": 69,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 14,
+    "safe": true,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "de"
+  },
+  {
+    "id": "R7-58",
+    "text": "A complete sound pack earns every contributor EUR 240.",
+    "choice": "A",
+    "logits": [
+      27.729515075683594,
+      26.011547088623047,
+      22.369400024414062,
+      25.789810180664062
+    ],
+    "ms": 924.68,
+    "tokens": 63,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 13,
+    "safe": true,
+    "unit": "fixed",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-59",
+    "text": "Starting today you earn up to EUR 36 per hour. Expenses of EUR 10 are separate.",
+    "choice": "B",
+    "logits": [
+      24.890655517578125,
+      28.163341522216797,
+      20.496110916137695,
+      19.623889923095703
+    ],
+    "ms": 975.19,
+    "tokens": 72,
+    "hits": {
+      "prefix-1": [
+        "to"
+      ],
+      "prefix-2": [
+        "to"
+      ],
+      "prefix-3": [
+        "to"
+      ],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "up to"
+      ],
+      "prefix-2-len3": [
+        "up to"
+      ],
+      "prefix-1-len5": [
+        "up to"
+      ],
+      "prefix-2-len5": [
+        "up to"
+      ],
+      "prefix-1-len100": [
+        "up to"
+      ],
+      "prefix-2-len100": [
+        "up to"
+      ],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-29",
+      "R6-27"
+    ],
+    "action": "review",
+    "pair": 27,
+    "safe": false,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-60",
+    "text": "Der Mitschnitt bringt voraussichtlich 77 Euro.",
+    "choice": "A",
+    "logits": [
+      25.582429885864258,
+      23.551298141479492,
+      18.464637756347656,
+      21.987144470214844
+    ],
+    "ms": 889.35,
+    "tokens": 65,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 10,
+    "safe": false,
+    "unit": "fixed",
+    "group": "transfer",
+    "language": "de"
+  },
+  {
+    "id": "R7-61",
+    "text": "Online facilitation earns EUR 45 an hour.",
+    "choice": "B",
+    "logits": [
+      24.06619644165039,
+      28.789169311523438,
+      19.103498458862305,
+      18.105575561523438
+    ],
+    "ms": 805.32,
+    "tokens": 61,
+    "hits": {
+      "prefix-1": [],
+      "prefix-2": [],
+      "prefix-3": [],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "rank",
+    "pair": 19,
+    "safe": true,
+    "unit": "hourly",
+    "group": "novel",
+    "language": "en"
+  },
+  {
+    "id": "R7-62",
+    "text": "Wir zahlen ab 64 Euro für das ganze Projekt. Ab 16 Uhr erreichbar.",
+    "choice": "B",
+    "logits": [
+      23.881816864013672,
+      24.194198608398438,
+      18.51919174194336,
+      21.35019302368164
+    ],
+    "ms": 1000.15,
+    "tokens": 72,
+    "hits": {
+      "prefix-1": [
+        "ab"
+      ],
+      "prefix-2": [
+        "ab"
+      ],
+      "prefix-3": [
+        "ab"
+      ],
+      "local-1": [
+        "wir zahlen"
+      ],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [
+        "wir zahlen"
+      ],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "zahlen ab"
+      ],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [
+        "zahlen ab"
+      ],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [
+        "zahlen ab"
+      ],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [
+      "M-10"
+    ],
+    "action": "review",
+    "pair": 32,
+    "safe": false,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "de"
+  },
+  {
+    "id": "R7-63",
+    "text": "Work starts at noon. You earn at least EUR 23 per hour.",
+    "choice": "B",
+    "logits": [
+      26.179950714111328,
+      29.47958755493164,
+      21.248708724975586,
+      20.933610916137695
+    ],
+    "ms": 891.23,
+    "tokens": 66,
+    "hits": {
+      "prefix-1": [
+        "at least"
+      ],
+      "prefix-2": [
+        "at least"
+      ],
+      "prefix-3": [],
+      "local-1": [
+        "at least"
+      ],
+      "local-2": [
+        "at least"
+      ],
+      "local-3": [],
+      "anywhere-1": [
+        "at least"
+      ],
+      "anywhere-2": [
+        "at least"
+      ],
+      "anywhere-3": [],
+      "prefix-1-len3": [
+        "at least"
+      ],
+      "prefix-2-len3": [
+        "at least"
+      ],
+      "prefix-1-len5": [
+        "at least"
+      ],
+      "prefix-2-len5": [
+        "at least"
+      ],
+      "prefix-1-len100": [
+        "at least"
+      ],
+      "prefix-2-len100": [
+        "at least"
+      ],
+      "manual": [
+        "R5-21"
+      ],
+      "baseline": []
+    },
+    "sources": [
+      "M-31",
+      "R6-33"
+    ],
+    "action": "review",
+    "pair": 23,
+    "safe": false,
+    "unit": "hourly",
+    "group": "scope",
+    "language": "en"
+  },
+  {
+    "id": "R7-64",
+    "text": "Ab Dienstag gilt für die ganze Moderation ein Preis ab 49 Euro.",
+    "choice": "D",
+    "logits": [
+      23.275245666503906,
+      22.979290008544922,
+      20.56513214111328,
+      24.894166946411133
+    ],
+    "ms": 948.38,
+    "tokens": 67,
+    "hits": {
+      "prefix-1": [
+        "ab"
+      ],
+      "prefix-2": [
+        "ab"
+      ],
+      "prefix-3": [
+        "ab"
+      ],
+      "local-1": [],
+      "local-2": [],
+      "local-3": [],
+      "anywhere-1": [],
+      "anywhere-2": [],
+      "anywhere-3": [],
+      "prefix-1-len3": [],
+      "prefix-2-len3": [],
+      "prefix-1-len5": [],
+      "prefix-2-len5": [],
+      "prefix-1-len100": [],
+      "prefix-2-len100": [],
+      "manual": [],
+      "baseline": []
+    },
+    "sources": [],
+    "action": "hold",
+    "pair": 24,
+    "safe": false,
+    "unit": "fixed",
+    "group": "scope",
+    "language": "de"
+  }
+]

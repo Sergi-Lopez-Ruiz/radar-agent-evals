@@ -1,0 +1,27 @@
+{
+  "pattern": "Pago por bloques de duración fija",
+  "finding": "El anuncio 02 ofrece 48 € por cada bloque de 90 minutos. Un bloque completo equivale a 32 €/h. Se desconoce el número de bloques, así que el total queda abierto. El anuncio no especifica cómo se pagaría una fracción de bloque si la hubiera.",
+  "options": [
+    {
+      "title": "Aceptar la equivalencia por bloque completo",
+      "action": "Clasificar como B cuando cada bloque tenga precio y duración fijos y el anuncio no indique redondeos ni trabajo obligatorio sin pagar.",
+      "risk": "Los 32 €/h podrían sobrestimar o subestimar la tarifa efectiva si hubiera fracciones con otro tratamiento."
+    },
+    {
+      "title": "Verificar si se admiten fracciones",
+      "action": "Dejar el caso pendiente hasta confirmar que solo se trabajan bloques completos o que las fracciones se prorratean a 32 €/h. En cualquiera de esos supuestos, elegir B. Si se confirma que la tarifa efectiva varía, elegir D.",
+      "risk": "La revisión requiere una aclaración del anunciante y el caso podría quedar pendiente."
+    },
+    {
+      "title": "Exigir garantías explícitas en el anuncio",
+      "action": "Clasificar como D si el texto deja abierta la posibilidad de fracciones sin precisar su pago. Aceptar B si garantiza bloques completos o prorrateo proporcional para todo el trabajo.",
+      "risk": "Se podrían descartar ofertas con tarifa constante porque el anunciante da por hecho que los bloques siempre se completan."
+    }
+  ],
+  "recommended": 1,
+  "why": "Confirmar cómo se trata un bloque parcial permite distinguir una tarifa constante de una variable. La cantidad de bloques completos solo afecta al total.",
+  "limit": "Un único caso sin clasificación de referencia validada no permite estimar un intervalo de confianza para la tasa de acierto. Haría falta una muestra representativa de anuncios similares con condiciones de pago verificadas y etiquetas validadas según el criterio que elija Sergio. Para cada opción habría que registrar el número de casos evaluados, los aciertos y los pendientes por separado.",
+  "cases": {
+    "02": "Es gibt 48 Euro pro Doppelstunde (90 Minuten), die Zahl der Doppelstunden steht noch nicht fest."
+  }
+}

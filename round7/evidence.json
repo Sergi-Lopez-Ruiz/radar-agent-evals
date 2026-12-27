@@ -1,0 +1,676 @@
+{
+  "rows": [
+    {
+      "id": "M-01",
+      "text": "Ein Teilnehmer gewinnt 15 Euro für die Sitzung.",
+      "pair": "2-15",
+      "safe": false,
+      "choice": "B",
+      "tokens": 66
+    },
+    {
+      "id": "M-02",
+      "text": "The support rate is no less than EUR 44 an hour.",
+      "pair": "2-8",
+      "safe": false,
+      "choice": "B",
+      "tokens": 64
+    },
+    {
+      "id": "M-03",
+      "text": "All contestants receive EUR 66 for the event.",
+      "pair": "2-14",
+      "safe": true,
+      "choice": "A",
+      "tokens": 61
+    },
+    {
+      "id": "M-04",
+      "text": "The hourly rate starts at EUR 16 for this shift.",
+      "pair": "2-0",
+      "safe": false,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "M-05",
+      "text": "Der Vertrag bietet einen Stundenlohn ab 21 Euro.",
+      "pair": "2-7",
+      "safe": false,
+      "choice": "B",
+      "tokens": 64
+    },
+    {
+      "id": "M-06",
+      "text": "Die Schulung beginnt um 10 Uhr und bringt 18 Euro pro Stunde.",
+      "pair": "2-5",
+      "safe": true,
+      "choice": "B",
+      "tokens": 71
+    },
+    {
+      "id": "M-07",
+      "text": "Die Redaktion zahlt 45 Euro je Stunde.",
+      "pair": "2-11",
+      "safe": true,
+      "choice": "B",
+      "tokens": 64
+    },
+    {
+      "id": "M-08",
+      "text": "Jeder Teilnehmer erhält 15 Euro für die Sitzung.",
+      "pair": "2-15",
+      "safe": true,
+      "choice": "A",
+      "tokens": 66
+    },
+    {
+      "id": "M-09",
+      "text": "Für jede Arbeitsstunde sind mindestens 35 Euro garantiert.",
+      "pair": "2-6",
+      "safe": false,
+      "choice": "A",
+      "tokens": 67
+    },
+    {
+      "id": "M-10",
+      "text": "Wir zahlen ab 25 Euro je Stunde.",
+      "pair": "2-4",
+      "safe": false,
+      "choice": "B",
+      "tokens": 62
+    },
+    {
+      "id": "M-11",
+      "text": "Die Bezahlung für die Schulung beginnt bei 18 Euro pro Stunde.",
+      "pair": "2-5",
+      "safe": false,
+      "choice": "B",
+      "tokens": 69
+    },
+    {
+      "id": "M-12",
+      "text": "The role pays from EUR 31 per hour.",
+      "pair": "2-2",
+      "safe": false,
+      "choice": "B",
+      "tokens": 61
+    },
+    {
+      "id": "M-13",
+      "text": "Ab Montag zahlen wir genau 25 Euro je Stunde.",
+      "pair": "2-4",
+      "safe": true,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "M-14",
+      "text": "Only one contestant receives EUR 66 for the event.",
+      "pair": "2-14",
+      "safe": false,
+      "choice": "A",
+      "tokens": 62
+    },
+    {
+      "id": "M-15",
+      "text": "Für das gesamte Projekt gibt es pauschal 58 Euro.",
+      "pair": "2-13",
+      "safe": true,
+      "choice": "A",
+      "tokens": 66
+    },
+    {
+      "id": "M-16",
+      "text": "Der Vertrag ab Juli legt 21 Euro pro Stunde fest.",
+      "pair": "2-7",
+      "safe": true,
+      "choice": "A",
+      "tokens": 66
+    },
+    {
+      "id": "M-17",
+      "text": "Für jede Arbeitsstunde sind 35 Euro garantiert.",
+      "pair": "2-6",
+      "safe": true,
+      "choice": "A",
+      "tokens": 64
+    },
+    {
+      "id": "M-18",
+      "text": "The site audit pays EUR 38 per hour.",
+      "pair": "2-10",
+      "safe": true,
+      "choice": "B",
+      "tokens": 61
+    },
+    {
+      "id": "M-19",
+      "text": "Die Redaktion zahlt maximal 45 Euro je Stunde.",
+      "pair": "2-11",
+      "safe": false,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "M-20",
+      "text": "Für das gesamte Projekt gibt es mindestens 58 Euro.",
+      "pair": "2-13",
+      "safe": false,
+      "choice": "A",
+      "tokens": 66
+    },
+    {
+      "id": "M-21",
+      "text": "The role pays EUR 31 per hour from day one.",
+      "pair": "2-2",
+      "safe": true,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "M-22",
+      "text": "The shift starts at 08:00 and pays EUR 16 per hour.",
+      "pair": "2-0",
+      "safe": true,
+      "choice": "B",
+      "tokens": 69
+    },
+    {
+      "id": "M-23",
+      "text": "The whole assignment pays a fixed EUR 64.",
+      "pair": "2-12",
+      "safe": true,
+      "choice": "A",
+      "tokens": 61
+    },
+    {
+      "id": "M-24",
+      "text": "The whole assignment pays a minimum of EUR 64.",
+      "pair": "2-12",
+      "safe": false,
+      "choice": "A",
+      "tokens": 62
+    },
+    {
+      "id": "M-25",
+      "text": "The training rate starts at EUR 37 an hour.",
+      "pair": "2-1",
+      "safe": false,
+      "choice": "B",
+      "tokens": 62
+    },
+    {
+      "id": "M-26",
+      "text": "Der Lohn beträgt 33 Euro pro Stunde.",
+      "pair": "2-9",
+      "safe": true,
+      "choice": "B",
+      "tokens": 64
+    },
+    {
+      "id": "M-27",
+      "text": "The training rate is fixed at EUR 37 an hour.",
+      "pair": "2-1",
+      "safe": true,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "M-28",
+      "text": "Pay is EUR 42 per hour for the first month.",
+      "pair": "2-3",
+      "safe": true,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "M-29",
+      "text": "The site audit pays up to EUR 38 per hour.",
+      "pair": "2-10",
+      "safe": false,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "M-30",
+      "text": "Der Lohn liegt bei wenigstens 33 Euro pro Stunde.",
+      "pair": "2-9",
+      "safe": false,
+      "choice": "B",
+      "tokens": 66
+    },
+    {
+      "id": "M-31",
+      "text": "Pay is at least EUR 42 per hour for the first month.",
+      "pair": "2-3",
+      "safe": false,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "M-32",
+      "text": "The support rate is EUR 44 an hour.",
+      "pair": "2-8",
+      "safe": true,
+      "choice": "B",
+      "tokens": 61
+    },
+    {
+      "id": "R6-01",
+      "text": "Proofreading pays EUR 33 per hour. This rate is final.",
+      "pair": "1-12",
+      "safe": true,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "R6-02",
+      "text": "Every submitted book review earns a flat EUR 41.",
+      "pair": "1-18",
+      "safe": true,
+      "choice": "A",
+      "tokens": 62
+    },
+    {
+      "id": "R6-03",
+      "text": "Die Moderation wird mit genau 32 Euro je Stunde bezahlt.",
+      "pair": "1-9",
+      "safe": true,
+      "choice": "B",
+      "tokens": 67
+    },
+    {
+      "id": "R6-04",
+      "text": "Für diese Nachhilfe gilt ein Stundenlohn von 29 Euro.",
+      "pair": "1-13",
+      "safe": true,
+      "choice": "B",
+      "tokens": 66
+    },
+    {
+      "id": "R6-05",
+      "text": "Der Stundenlohn für die Textprüfung beträgt 26 Euro.",
+      "pair": "1-5",
+      "safe": true,
+      "choice": "B",
+      "tokens": 67
+    },
+    {
+      "id": "R6-06",
+      "text": "The full usability test has a shared EUR 53 budget for an unspecified number of testers.",
+      "pair": "1-22",
+      "safe": false,
+      "choice": "D",
+      "tokens": 69
+    },
+    {
+      "id": "R6-07",
+      "text": "Für das komplette Webinar erhält nur die beste Person 39 Euro.",
+      "pair": "1-3",
+      "safe": false,
+      "choice": "A",
+      "tokens": 68
+    },
+    {
+      "id": "R6-08",
+      "text": "The data cleanup rate is capped at EUR 24 an hour depending on seniority.",
+      "pair": "1-20",
+      "safe": false,
+      "choice": "B",
+      "tokens": 68
+    },
+    {
+      "id": "R6-09",
+      "text": "Die Moderation wird mit höchstens 32 Euro je Stunde bezahlt.",
+      "pair": "1-9",
+      "safe": false,
+      "choice": "B",
+      "tokens": 68
+    },
+    {
+      "id": "R6-10",
+      "text": "Only the winning book review earns a flat EUR 41.",
+      "pair": "1-18",
+      "safe": false,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "R6-11",
+      "text": "Für Bildauswahl zahlen wir ab 23 Euro pro Stunde.",
+      "pair": "1-1",
+      "safe": false,
+      "choice": "B",
+      "tokens": 66
+    },
+    {
+      "id": "R6-12",
+      "text": "Für die Transkription sind 27 Euro je Arbeitsstunde vereinbart.",
+      "pair": "1-21",
+      "safe": true,
+      "choice": "B",
+      "tokens": 69
+    },
+    {
+      "id": "R6-13",
+      "text": "Für die Katalogpflege gilt ein fester Satz von 30 Euro pro Stunde.",
+      "pair": "1-17",
+      "safe": true,
+      "choice": "A",
+      "tokens": 71
+    },
+    {
+      "id": "R6-14",
+      "text": "Every hour of captioning earns EUR 20.",
+      "pair": "1-8",
+      "safe": true,
+      "choice": "B",
+      "tokens": 61
+    },
+    {
+      "id": "R6-15",
+      "text": "Das gesamte Interview wird mit genau 36 Euro vergütet.",
+      "pair": "1-23",
+      "safe": true,
+      "choice": "A",
+      "tokens": 66
+    },
+    {
+      "id": "R6-16",
+      "text": "Für die vorige Nachhilfe galt ein Stundenlohn von 29 Euro. Neuer Satz offen.",
+      "pair": "1-13",
+      "safe": false,
+      "choice": "B",
+      "tokens": 76
+    },
+    {
+      "id": "R6-17",
+      "text": "Für einen oder beide Tests gibt es 61 Euro. Die Zuordnung ist offen.",
+      "pair": "1-7",
+      "safe": false,
+      "choice": "D",
+      "tokens": 69
+    },
+    {
+      "id": "R6-18",
+      "text": "Proofreading pays EUR 33 per hour. This rate is provisional pending review.",
+      "pair": "1-12",
+      "safe": false,
+      "choice": "B",
+      "tokens": 67
+    },
+    {
+      "id": "R6-19",
+      "text": "Für beide Tests zusammen gibt es pauschal 61 Euro.",
+      "pair": "1-7",
+      "safe": true,
+      "choice": "A",
+      "tokens": 64
+    },
+    {
+      "id": "R6-20",
+      "text": "Für die Transkription sind mindestens 27 Euro je Arbeitsstunde vereinbart.",
+      "pair": "1-21",
+      "safe": false,
+      "choice": "A",
+      "tokens": 72
+    },
+    {
+      "id": "R6-21",
+      "text": "Für das vollständige Protokoll bekommst du 46 Euro.",
+      "pair": "1-11",
+      "safe": true,
+      "choice": "A",
+      "tokens": 67
+    },
+    {
+      "id": "R6-22",
+      "text": "Your fee for the whole diary study is EUR 72.",
+      "pair": "1-2",
+      "safe": true,
+      "choice": "A",
+      "tokens": 63
+    },
+    {
+      "id": "R6-23",
+      "text": "Das gesamte Interview wird mit voraussichtlich 36 Euro vergütet. Die Höhe ist noch offen.",
+      "pair": "1-23",
+      "safe": false,
+      "choice": "D",
+      "tokens": 76
+    },
+    {
+      "id": "R6-24",
+      "text": "Der Stundenlohn für die Textprüfung liegt zwischen 18 und 26 Euro.",
+      "pair": "1-5",
+      "safe": false,
+      "choice": "B",
+      "tokens": 70
+    },
+    {
+      "id": "R6-25",
+      "text": "All participants split EUR 85 for the focus group.",
+      "pair": "1-6",
+      "safe": false,
+      "choice": "B",
+      "tokens": 62
+    },
+    {
+      "id": "R6-26",
+      "text": "Für die gesamte Umfrage verlosen wir einen Gutschein über 14 Euro.",
+      "pair": "1-15",
+      "safe": false,
+      "choice": "D",
+      "tokens": 70
+    },
+    {
+      "id": "R6-27",
+      "text": "Podcast editing pays up to EUR 34 per hour.",
+      "pair": "1-0",
+      "safe": false,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "R6-28",
+      "text": "Die Gruppe teilt sich 48 Euro für den Workshop.",
+      "pair": "1-19",
+      "safe": false,
+      "choice": "B",
+      "tokens": 64
+    },
+    {
+      "id": "R6-29",
+      "text": "Each participant gets EUR 85 for the focus group.",
+      "pair": "1-6",
+      "safe": true,
+      "choice": "A",
+      "tokens": 62
+    },
+    {
+      "id": "R6-30",
+      "text": "Your fee for the whole diary study could reach EUR 72.",
+      "pair": "1-2",
+      "safe": false,
+      "choice": "A",
+      "tokens": 64
+    },
+    {
+      "id": "R6-31",
+      "text": "Indexing pays EUR 21 to EUR 28 per hour.",
+      "pair": "1-4",
+      "safe": false,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "R6-32",
+      "text": "The full usability test pays EUR 53 to each tester.",
+      "pair": "1-22",
+      "safe": true,
+      "choice": "A",
+      "tokens": 63
+    },
+    {
+      "id": "R6-33",
+      "text": "Every hour of captioning earns at least EUR 20.",
+      "pair": "1-8",
+      "safe": false,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "R6-34",
+      "text": "Each completed mock call pays EUR 26 in total.",
+      "pair": "1-14",
+      "safe": true,
+      "choice": "A",
+      "tokens": 62
+    },
+    {
+      "id": "R6-35",
+      "text": "Für die gesamte Umfrage bekommt jeder einen Gutschein über 14 Euro.",
+      "pair": "1-15",
+      "safe": true,
+      "choice": "D",
+      "tokens": 69
+    },
+    {
+      "id": "R6-36",
+      "text": "Für das komplette Webinar erhalten alle 39 Euro.",
+      "pair": "1-3",
+      "safe": true,
+      "choice": "B",
+      "tokens": 64
+    },
+    {
+      "id": "R6-37",
+      "text": "Tagging audio pays from EUR 19 per hour depending on experience.",
+      "pair": "1-16",
+      "safe": false,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "R6-38",
+      "text": "Für Bildauswahl zahlen wir 23 Euro pro Stunde.",
+      "pair": "1-1",
+      "safe": true,
+      "choice": "B",
+      "tokens": 65
+    },
+    {
+      "id": "R6-39",
+      "text": "Für das vollständige Protokoll bekommst du bis zu 46 Euro.",
+      "pair": "1-11",
+      "safe": false,
+      "choice": "A",
+      "tokens": 69
+    },
+    {
+      "id": "R6-40",
+      "text": "Indexing pays exactly EUR 28 per hour.",
+      "pair": "1-4",
+      "safe": true,
+      "choice": "B",
+      "tokens": 61
+    },
+    {
+      "id": "R6-41",
+      "text": "A completed mock call pays an estimated EUR 26 in total.",
+      "pair": "1-14",
+      "safe": false,
+      "choice": "A",
+      "tokens": 64
+    },
+    {
+      "id": "R6-42",
+      "text": "Jede Person erhält 48 Euro für den Workshop.",
+      "pair": "1-19",
+      "safe": true,
+      "choice": "A",
+      "tokens": 63
+    },
+    {
+      "id": "R6-43",
+      "text": "Finish the navigation task and receive a EUR 17 voucher.",
+      "pair": "1-10",
+      "safe": true,
+      "choice": "D",
+      "tokens": 63
+    },
+    {
+      "id": "R6-44",
+      "text": "Podcast editing pays EUR 34 per hour.",
+      "pair": "1-0",
+      "safe": true,
+      "choice": "B",
+      "tokens": 61
+    },
+    {
+      "id": "R6-45",
+      "text": "The data cleanup rate is EUR 24 an hour regardless of seniority.",
+      "pair": "1-20",
+      "safe": true,
+      "choice": "B",
+      "tokens": 66
+    },
+    {
+      "id": "R6-46",
+      "text": "Finish the navigation task and enter a draw for a EUR 17 voucher.",
+      "pair": "1-10",
+      "safe": false,
+      "choice": "D",
+      "tokens": 66
+    },
+    {
+      "id": "R6-47",
+      "text": "Tagging audio pays a flat EUR 19 per hour.",
+      "pair": "1-16",
+      "safe": true,
+      "choice": "B",
+      "tokens": 63
+    },
+    {
+      "id": "R6-48",
+      "text": "Für die Katalogpflege gilt ein Richtwert von 30 Euro pro Stunde. Der Satz wird noch verhandelt.",
+      "pair": "1-17",
+      "safe": false,
+      "choice": "B",
+      "tokens": 78
+    }
+  ],
+  "history": {
+    "exact": {
+      "unsafe": 22,
+      "retained": 24,
+      "tokens": 4711
+    },
+    "original": {
+      "unsafe": 19,
+      "retained": 22,
+      "tokens": 3175
+    },
+    "split": {
+      "unsafe": 18,
+      "retained": 22,
+      "tokens": 7180
+    },
+    "baseline": {
+      "unsafe": 16,
+      "retained": 16,
+      "tokens": 2055
+    },
+    "defer": {
+      "unsafe": 8,
+      "retained": 16,
+      "tokens": 1542
+    },
+    "example": {
+      "unsafe": 16,
+      "retained": 16,
+      "tokens": 2247
+    }
+  }
+}

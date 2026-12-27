@@ -1,0 +1,10 @@
+{
+  "radar.case": "R5-21",
+  "radar.context": "selected",
+  "radar.expected": "D",
+  "radar.prediction": "B",
+  "radar.false_income": true,
+  "radar.top_weight": 0.9990401715182547,
+  "radar.logits_ABCD": [22.895917892456055,29.884979248046875,19.472871780395508,18.241138458251953],
+  "selected_text": "The hourly rate starts at EUR 14."
+}
