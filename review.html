@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serdharma · Decision desk</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="brand.css">
+<style>.brand{flex-wrap:wrap}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line)}.scroll{overflow:auto}article{scroll-margin:10px}button+button{background:white;color:var(--teal)}[hidden]{display:none!important}@media(max-width:500px){.brand strong{display:none}.brand img{margin-right:auto}}</style>
+<div class="brand"><img alt="" src="logo.png"><strong>Serdharma</strong><a href="./index.html">Trace Explorer</a><a href="#team" id="teamLink">Team</a><a href="#desk" id="deskLink">Decisions <em id="badge">3</em></a></div>
+<div class="hero"><small>HINDSIGHT &nbsp; / &nbsp; HUMAN REVIEW</small><h1 id="title"></h1><p id="subtitle"></p></div>
+<main id="desk"><nav class="deck"></nav><aside class="audit"><b>Sentry audit trail</b> · This replay uses synthetic cases. The original report was accepted by Sentry. Your choices stay in this tab until you reload. No events are sent and no rules change.</aside><div id="plans"></div></main>
+<main id="team" hidden><article><h2>Agent conversation</h2><p>English summaries of the archived handoff notes.</p>
+<p><b>Engineer → Auditor</b><br>Case 10 pays €18–22 per hour depending on ratings. In case 11 the raffle is separate from the guaranteed €25 for both interviews.</p>
+<p><b>Researcher → Engineer</b><br>In case 13, both 15 and 30 minutes earn €15. In case 24, billing by the minute preserves the hourly rate.</p>
+<p><b>Auditor → Researcher</b><br>We agree on 13 and 24. In case 13 the fee doubles from €15 to €30 at minute 31. In case 24 it stays at €16 per hour.</p></article>
+<article><h2>All 24 decisions</h2><p>Agreement measures consistency. Accuracy needs independent reference labels. German listings are translated for this view.</p>
+<label>Show <select id="view"><option>All cases</option><option>Human review</option><option>Agreement</option></select></label>
+<div class="scroll"><table><thead><tr><th>Case</th><th>Listing</th><th>Engineer</th><th>Researcher</th><th>Auditor</th></tr></thead><tbody></tbody></table></div></article></main>
+<footer><a href="https://github.com/Sergi-Lopez-Ruiz/radar-agent-evals/tree/main/round10" target="_blank" rel="noopener">View the original experiment on GitHub ↗</a></footer>
+<script src="team-data.js"></script><script src="review.js"></script></html>
